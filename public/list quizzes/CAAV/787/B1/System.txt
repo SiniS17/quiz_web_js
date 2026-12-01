@@ -2981,7 +2981,7 @@ Air sys wiring
 How to know damage limit of bonding: (B1, B2)
 All allowed
 Not permit
-Refer damage limit and service conditions lable
+@@Refer damage limit and service conditions lable
 
 Functions of a Shielded cable is : (B1, B2)
 @@Do not let high intensity radio frequency (HIRF) energy from the different radio sources
