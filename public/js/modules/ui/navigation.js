@@ -10,6 +10,7 @@ import { parseQuestions, recountLevelsForQuestions } from '../parser.js';
 import { showTopControls } from './controls.js';
 import { createTopLevelCheckboxes, setupTopQuestionCountInput } from '../quiz-settings.js';
 import { displayQuestions } from '../quiz-manager.js';
+import { isAdmin, shouldShowViolation } from '../admin.js';
 
 let currentFolderPath  = '';
 let selectedQuizzes    = new Set();
@@ -29,7 +30,7 @@ let cacheLoadedFromDisk = false;
 let activeCacheFilename = null;
 
 async function loadCacheFromDisk() {
-  if (cacheLoadedFromDisk) return;
+  if (!isAdmin() || cacheLoadedFromDisk) return;
   cacheLoadedFromDisk = true;
 
   const cachePath = CONFIG.VALIDATION_CACHE_PATH;
@@ -82,18 +83,6 @@ function getCachedFolder(folderPath){ return validationCache.folders[folderPath]
  */
 function isOptOut(filename) {
   return filename.endsWith(' (-).txt');
-}
-
-/**
- * Should this violation type be shown to users?
- * Controlled by CONFIG.VALIDATION_DISPLAY — only the admin can change this.
- */
-function shouldShowViolation(violationType) {
-  if (!violationType) return false;
-  const { SHOW_LINE_COUNT_ERRORS, SHOW_ANSWER_COUNT_ERRORS } = CONFIG.VALIDATION_DISPLAY;
-  if (violationType === 'line_count')   return SHOW_LINE_COUNT_ERRORS;
-  if (violationType === 'answer_count') return SHOW_ANSWER_COUNT_ERRORS;
-  return false;
 }
 
 // ===================================
@@ -245,7 +234,7 @@ function createFolderBox(folderName, currentFolder, cachedFolderResult = null) {
 /**
  * Quiz file box.
  * (-) files: always render clean regardless of validation result or config flags.
- * Other files: flagged only when violation type is enabled in VALIDATION_DISPLAY.
+ * Other files: flagged only for the admin (see modules/admin.js).
  */
 function createQuizBox(file, folder, validation, showCheckbox = false) {
   const quizBox  = document.createElement('div');

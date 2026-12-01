@@ -5,6 +5,7 @@ import { shuffle, addFadeInAnimation } from '../utils.js';
 import { getAnsweredQuestions, setAnsweredQuestions } from '../state.js';
 import { updateProgressIndicator } from './progress.js';
 import { getLiveTestCheckbox, updateLiveScore, highlightLiveAnswers } from '../live-test.js';
+import { shouldShowViolation } from '../admin.js';
 import { getQuizState } from '../state.js';
 
 /**
@@ -55,17 +56,6 @@ function validateQuestionBlock(questionText) {
 }
 
 /**
- * Should this violation type be shown to the user?
- * Reads from CONFIG.VALIDATION_DISPLAY.
- */
-function shouldShowViolation(violationType) {
-  const { SHOW_LINE_COUNT_ERRORS, SHOW_ANSWER_COUNT_ERRORS } = CONFIG.VALIDATION_DISPLAY;
-  if (violationType === 'line_count')   return SHOW_LINE_COUNT_ERRORS;
-  if (violationType === 'answer_count') return SHOW_ANSWER_COUNT_ERRORS;
-  return false;
-}
-
-/**
  * Build the passage context element shown above a question.
  * @param {string} passageText - Plain text of the passage body
  * @returns {HTMLElement}
@@ -99,11 +89,11 @@ export function createPassageElement(passageText) {
  *
  * If passageRef is set, a styled reading-passage block is prepended.
  *
- * If a violation is detected AND the relevant display flag is on:
+ * If a violation is detected AND the viewer is the admin:
  *   line_count   → .question-invalid        (red stripes, interaction blocked)
  *   answer_count → .question-invalid-violet (violet stripes, interaction blocked)
  *
- * If the display flag is off the question renders normally (no stripe/block).
+ * For everyone else the question renders normally (no stripe/block).
  */
 export function createQuestionElement(questionInput, index) {
   // Normalise: accept both plain strings and question objects
