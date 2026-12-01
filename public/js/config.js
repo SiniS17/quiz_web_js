@@ -135,9 +135,9 @@ export const CONFIG = {
   //   node scripts/generate-validation-cache.js
   //
   // The script always checks BOTH validation criteria and writes full results.
-  // What users actually see is controlled by VALIDATION_DISPLAY below.
+  // Only the admin sees them; see VALIDATION_DISPLAY below.
   //
-  // Set to null to disable cache loading (no validation shown to users at all).
+  // Set to null to disable cache loading (no folder/file flags in the quiz grid).
 
   VALIDATION_CACHE_PATH: '/validation-cache.json',
 
@@ -146,21 +146,17 @@ export const CONFIG = {
   // VALIDATION DISPLAY  ← admin-only
   // ===================================
   //
-  // Controls which error types are VISIBLE TO USERS.
-  // The cache always contains both types of results — these flags just
-  // decide what gets rendered in the quiz grid and inside quizzes.
+  // Regular users NEVER see validation flags. Only the signed-in admin does
+  // (sign in at /admin; see pages/api/admin.js for the login).
+  //
+  // These switches pick which error types the ADMIN sees:
   //
   //   line_count   → 🔴 red    — wrong number of lines per question block
   //   answer_count → 🟣 violet — wrong number of @@ correct answers
-  //
-  // true  / true  → users see both red and violet
-  // true  / false → users see only line-count errors (red)
-  // false / true  → users see only answer-count errors (violet)
-  // false / false → users see nothing, clean grid
 
   VALIDATION_DISPLAY: {
-    SHOW_LINE_COUNT_ERRORS:   false,
-    SHOW_ANSWER_COUNT_ERRORS: false,
+    SHOW_LINE_COUNT_ERRORS:   true,
+    SHOW_ANSWER_COUNT_ERRORS: true,
   },
 };
 
