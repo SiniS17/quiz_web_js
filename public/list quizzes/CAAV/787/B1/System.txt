@@ -480,7 +480,7 @@ Is the primary pilot interface with the FCE (Flight Control Electronics).
 
 When is the slave lane (MCP) becomes the master lane? (B1, B2)
 Every time the auto throttle function disengages and re-engages.
-Every time the autopilot system disengages and re-engages.
+@@Every time the autopilot system disengages and re-engages.
 Every time the auto disconnect switches disengage and re-engage.
 
 The autoland function has these flight phases: (B1, B2)
@@ -676,7 +676,7 @@ Hand mic and Headset
 How to connect service interphone jacks between P40 and P57?(B1)
 Set service interphone switch on P5 to ON
 Set service interphone switch on P5 to OFF
-Nothing to do.
+@@Nothing to do.
 
 The data format input to the VHF radios is: (B1)
 @@ARINC 429 low speed
@@ -2179,6 +2179,8 @@ Lowest pressure of the transducers on the 2 cylinders.
 @@Average pressure of the transducers on the 2 cylinders.
 
 The Crew Oxygen Minimum Dispatch Pressure data is resided in: (A, B1, B2)
+AMM ATA 12.
+AMM ATA 35.
 @@Flight Crew Operations Manual (FCOM).
 
 The passenger oxygen system uses gaseous oxygen: (B1, B2)
@@ -2979,6 +2981,7 @@ Air sys wiring
 How to know damage limit of bonding: (B1, B2)
 All allowed
 Not permit
+Refer damage limit and service conditions lable
 
 Functions of a Shielded cable is : (B1, B2)
 @@Do not let high intensity radio frequency (HIRF) energy from the different radio sources
