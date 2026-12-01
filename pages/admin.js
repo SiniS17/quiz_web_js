@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 
 export default function Admin() {
   const [admin, setAdmin] = useState(null); // null = still checking
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
 
@@ -21,7 +22,7 @@ export default function Admin() {
       const r = await fetch('/api/admin', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password }),
+        body: JSON.stringify({ username, password }),
       });
       if (r.ok) window.location.href = '/'; // full reload so the quiz app restarts
       else setError((await r.json()).error);
@@ -50,8 +51,10 @@ export default function Admin() {
       {admin === false && (
         <form style={box} onSubmit={signIn}>
           <h2>Admin sign in</h2>
+          <input style={field} type="text" placeholder="Username" autoComplete="username" autoCapitalize="none"
+                 value={username} onChange={e => setUsername(e.target.value)} autoFocus required />
           <input style={field} type="password" placeholder="Password" autoComplete="current-password"
-                 value={password} onChange={e => setPassword(e.target.value)} autoFocus required />
+                 value={password} onChange={e => setPassword(e.target.value)} required />
           <button className="nav-btn" type="submit">Sign in</button>
           {error && <p style={{ color: 'var(--error-color)' }}>{error}</p>}
         </form>

@@ -147,7 +147,7 @@ export const CONFIG = {
   // ===================================
   //
   // Regular users NEVER see validation flags. Only the signed-in admin does
-  // (sign in at /admin; password = ADMIN_PASSWORD environment variable).
+  // (sign in at /admin; see pages/api/admin.js for the login).
   //
   // These switches pick which error types the ADMIN sees:
   //

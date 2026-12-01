@@ -10,9 +10,9 @@ Quiz files are `.txt` in `public/list quizzes/`.
 Goal: only the owner sees the red/violet validation flags; regular users never do.
 
 **How it works**
-- Sign in at `/admin` (not linked publicly). Password = `ADMIN_PASSWORD` env var.
+- Sign in at `/admin` (not linked publicly). Login `admin` / `admin` by default.
 - `pages/api/admin.js` checks it and sets a signed, HttpOnly cookie (30 days).
-  Changing the password signs out all sessions. No env var = no admin.
+  `ADMIN_USER` / `ADMIN_PASSWORD` env vars override the default. Changing either signs out all sessions.
 - `public/js/modules/admin.js` asks the server on startup; `shouldShowViolation()`
   there is the only rule for showing flags.
 
@@ -28,11 +28,11 @@ Goal: only the owner sees the red/violet validation flags; regular users never d
 - Files ending in ` (-).txt` stay unflagged, as before.
 
 **Setup**
-- Vercel: Project Settings → Environment Variables → `ADMIN_PASSWORD`, then redeploy.
-- Replit: add `ADMIN_PASSWORD` in Secrets, then restart.
-- Local: put `ADMIN_PASSWORD=...` in `.env.local` (never commit it).
+- None needed: deploy and sign in with `admin` / `admin`.
+- To make it private, set `ADMIN_PASSWORD` (Vercel env vars, Replit Secrets or `.env.local`) and redeploy.
 
 **Limits**
 - This hides the display, it is not data protection: `validation-cache.json` and the
   quiz files (including `@@` answers) are still publicly downloadable.
-- No rate limit beyond a 1 s delay on wrong passwords, so use a long password.
+- The default login is public and guessable: anyone who finds `/admin` can see the flags
+  until `ADMIN_PASSWORD` is set. No rate limit beyond a 1 s delay on wrong logins.
