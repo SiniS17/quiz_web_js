@@ -1640,7 +1640,7 @@ Speed Brake function.
 
 The Slats and Flaps are controlled by:
 @@Electrically controlled and hydraulically operated.
-@@Hydraulically controlled and electrically operated.
+Hydraulically controlled and electrically operated.
 Mechanically controlled and electrically operated.
 
 The Power Control Unit (PCU) drives the Slats and Flaps with:
