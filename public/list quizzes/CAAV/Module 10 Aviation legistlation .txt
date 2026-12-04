@@ -228,7 +228,7 @@ Country of design.
 
 What is the enforcement effect of the 2006 civil aviation law? (ko có đáp án, GPT bảo 2007) (Level 1)
 2006.
-2007.
+@@2007.
 2008.
 2009
 
