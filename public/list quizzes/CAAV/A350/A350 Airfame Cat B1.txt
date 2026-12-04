@@ -1,0 +1,3079 @@
+Access doors and panels are identified by:
+Four-item code (3 digits of its zone and 1 letters)
+@@Five-item code (3 digits of its zone and 2 letters ,3 digits of its zone and 3 letters)
+Five-item code (2 letters and 3 digits of its zone )
+
+What is important information that helps to the inspection after hard landing(B1)
+@@The Smart ACMS Recorder (SAR) file analysis with the load analysis tool (SOMF).
+The landing Gross Weight (GW)at touchdown
+The vertical speed at touchdown
+
+Inspection after the Steering Angle of the NLG is more than the Limits is applicable
+When the NLG steering angle is more than 60 deg.
+When the NLG steering angle is more than 72 deg.
+@@When the NLG steering angle is more than 75 deg.
+
+After a Flight Crew Report (FCR) of a bird strike event
+@@You must do these inspections before the next ﬂight
+One flight to home base is permitted
+The inspection can be deferred for some certain flight cycles
+
+The reference (station 0) for all structural measurements in the X axis is located:
+@@210.2 in.(5340mm) forward of the aircraft nose.
+251.2 in. (6382 mm) forward of the aircraft nose.
+100 in. (2540 mm) forward of the aircraft nose.
+
+The fuselage station number shows the distance of a cross section from X=0 is measured in:
+Inch
+Centimeter
+@@Millimeter
+
+Stations are divided into the groups that follow:
+Fuselage Stations, Vertical/Horizontal Stabilizer Stations
+@@Fuselage Stations, Vertical/Horizontal Stabilizer Stations, Pylon Ribs, Wing Stations, Nacelle
+Fuselage Stations, Vertical/Horizontal Stabilizer Stations, Pylon Ribs
+
+Obey the precautions related to the ﬂight conﬁguration is applicable for
+Lifting of the Aircraft for maintenance operations and Lift the aircraft for wheel change
+@@Lifting of the Aircraft for maintenance operations and shoring
+Lift the aircraft for wheel change and shoring
+
+Can safety jack be used to lift the aircraft:
+@@No. it can cause damage to the fuselage
+Yes
+Yes if no fuel in the A/C
+
+Always put the jack legs parallel to the aircraft centerline.
+@@This is to make sure that the jack legs do not touch the ground equipment
+This is to make sure that the aircraft will be stable during jacking
+This is to make sure that the jack will be more stable during operating
+
+How many jacks do you need to Lift the aircraf for maintenance operations:
+@@3
+4
+5
+
+Aircraft maintenance configuration before you Lift the aircraft
+@@Remove the wheel chocksif they are in position, set the parking brake control switch to the OFF position
+Install the wheel chocks, set the parking brake control switch to OFF position.
+Remove the wheel chocks if they are in position, set the parking brake control switch to ON
+
+When you jack aircraft for wheel change
+@@Loading/unloading or fueling operation are not allowed
+You can do loading/unloading or fueling operation
+You can only do fueling operation, loading/unloading is not allowed
+
+When you jack the MLG with two rear tires are deflated and two forward tires are inflated
+You can lift the forward axles as normal
+Put theJACK - WHEEL CHANGE, MAIN/NOSE LANDING GEAR in position on the side where the tires are deflated until the adapter touches the ball pad of the bogie
+@@Replace them before you lift the forward axles
+
+You can lift the two axles of the bogie beam of the same MLG at the same time
+No
+@@Yes, if you keep the bogie beam approximately level
+Yes, if the aircraft is stable
+
+Shoring of the Aircraft is applicable to:(B1)
+Make sure aircraft more stable on jack
+Keep aircraft on jack with some certain big components are removed
+@@Decrease stresses in the area of the repair or modification to a minimum
+
+You can weigh the aircraft with
+The aircraft on jacks
+The aircraft on wheels.
+@@Both of above
+
+The purpose of weighing the aircraft
+To find the of the aircraft
+To calculate the Center Gravity(CG)
+@@Both of above
+
+Procedures to make the aircraft level
+Quick Leveling Procedure with the ADIRS
+Quick leveling procedure with a spirit level in the cabin or in the forward cargo compartment
+@@All of above.
+
+Before you tow the aircraft make sure that dimension H of the NLG is not more than.
+@@385mm
+310mm
+300mm
+
+The maximum permitted towing-angle on each side of the aircraft centerline is
+@@60 degrees
+72 degrees
+75 degrees
+
+If the passenger/crew doors are fully open and locked and/or the cargo doors are open in the vertical position
+You are not allow to tow the aircraft
+@@You can tow the aircraft with certain limited speed
+You can tow the aircraft with certain limited wind speed
+
+When towing by the NLG from the Front with a Towbar on Battery-Power Only, the maximum towing time is
+20 minutes
+25 minutes
+@@30 minutes
+
+When towing by the NLG from the Front with a Towbar on Battery-Power Only, which battery control aircraft braking
+BAT 1
+BAT 2
+@@EMER BAT 1 and EMER BAT 2
+
+You can tow an aircraft which has deflated tires in these conditions on the NLG
+Not more than one deflated tire
+Tow the aircraft with a towbar only
+@@Both of above
+
+You can tow an aircraft which has deflated tires in these conditions on the MLG
+Not more than three deflated tires on both MLGs
+@@Not more than one deflated tire on the same axle
+Both of above
+
+When you replace the wheel and tire assembly which has a deflated tire after towing
+You can replace the wheel and tire only
+@@You must also replace the adjacent wheel and tire assembly on the same axle
+You must also replace the adjacent wheel and tire assembly on the same MLG
+
+AWG means ( A,B1,B2)
+@@Wire size
+Wire Resistance
+Aircraft Wiring Guide
+
+In General case, Wire P/N Identification:
+@@Standard P/N + Wire type code + Wire gauge.
+Standard P/N + Code letter for number of cores + Wire gauge.
+Standard P/N + Wire gauge + Insulation color code
+
+Continuity Test of an Aircraft Wire, you can do Continuity test:
+With aircraft wire connected to a grounding point.
+With an extension wire.
+@@With aircraft wire connected to a grounding point or with an extension wire.
+
+What is operation you should not do in storm condition?
+Refuel/ defuel operation.
+@@Refuel/ defuel operation and use headset to communicate with flight deck from ground connection
+Use headset to communicate with flight deck from ground connection
+
+If you find an unsatisfactory cable in a fuel tank:
+Do repair unsatisfactory cable.
+@@Replace it with new one that has the same P/N.
+Do repair unsatisfactory cable or replace it with new one that has the same P/N.
+
+To do a check of the insulation test, you must you:
+@@MEGOHMMETER.
+OHMMETER
+None specific
+
+Each flow control and monitoring subsystem comprise
+01 ozone converter, 01 pack flow sensor, 01 pack inlet pressure-sensor, 01 pack inlet temperature-sensor and 02 Flow Control Valves (FCVs).
+@@01 ozone converter, 02 pack flow sensors, 01 pack inlet pressure-sensor, 01 pack inlet temperature-sensor and 02 Flow Control Valves (FCVs).
+02 ozone converters, 02 pack flow sensors, 01 pack inlet pressure-sensor, 01 pack inlet temperature-sensor and 02 Flow Control Valves (FCVs).
+
+The Trim Air Valve can be manually Positioned and locked
+@@Yes, can be manually positioned and locked 3 positions(Closed, LO, HI Pos)
+one pack inlet pressure-sensor, one pack inlet temperature-sensor and
+Yes, Locked 2 Positions(Closed, LO Position)
+
+If Pneumatic Air Distribution System (PADS) sends the signalto open the cross bleed valve
+Only CSAS 1 are inhibited
+Only CSAS 2 are inhibited
+@@Both CSAS are inhibited
+
+Which purpose of nitrogen supply to SCS Ground Service Equipment when filling SCS
+Supply nitrogen for Accumulator of SCS
+Using nitrogen Pressure to pressurized filling system
+@@Using nitrogen pressure to push SCS coolant in hose return to Ground Service EquipmentTank
+
+On the overhead reset panel, when you pull PACK1 (2) Reset Pushbutton this mean reset which
+ASCU1(2)
+@@ASCU1(2) and relate ACS application in CPIOM
+ASCU1(2) and ACU1(2)
+
+For quickly control Pack Outlet Temperature, which component main control by ACSU
+RAM Air inlet Door Actuator and Ram Air Outlet Door Actuator
+@@Temp control Valve
+Temp Control Valve and Pack Discharge Heating-Valve
+
+Which purpose of the Pack Discharge Heating Valve
+Add more hot air for increase temperature of pack outlet
+@@Minimum humid and also decrease ice build up
+Stop supply from pack when pack overheat
+
+A/C at high altitude (above 22 000ft) the temperature control valve receives hot air come through primary heat exchanger through
+@@Pack discharge heating check valve
+Pack discharge heating valve
+Pack discharge heating check valve and Pack discharge heating valve
+
+When the A/C is at low altitude (22 000ft), the pack discharge heating-valve is
+@@Open position
+Close position
+Modulating position
+
+A/C at high altitude (above 22 000ft) the pack discharge heating check valve primary heat exchanger through
+@@Open position
+Close position
+Keep remain last posion
+
+All temperature sensors of a pack send the data to (A,B1, B2)
+Channel 1 of corresponding ASCU
+Channel 2 of corresponding ASCU
+@@Dual channel of corresponding ASCU
+
+For control temperature of pack outlet, which component using by ACSU to get lowest temp demand in mixer
+@@Water extractor temperature-sensor and pack discharge temperature-sensor.
+Pack discharge Temperature sensor and compressor pack discharge sensor
+Main Heat exchanger Outlet Temp Sensor and Pack Discharge
+
+Relate to ASCU? Which answers follow is correct
+ASCU is dual channel controller, one channel in active mode, one in standby mode
+ASCU is dual channel controller, one channel in active mode, one in standby mode
+@@Each ASCU Channel control one FCV, ASCU is dual channel controller, one channel in active mode, one in standby mode.
+
+Which component take important data for ACSU control pack outlet temperature
+Pack discharge temperature Sensor
+Compressor Discharge Temperature-Sensor
+@@Water Extractor Temperature-Sensor
+
+In flight if packs overheat
+Pack auto shutdown for prevent damaged component
+@@Pack will continue to operated
+Depend A/C Attitude
+
+If packs overheat occurs when the A/C is on the ground
+FCVs remain open
+@@FCVs close automatically
+FCVs start modulating
+
+In case of compressor outlet temperature overheat or pack discharge temperature overheat
+FCV close automatically and the FAULT-light in the PACK1 (2) P/B comes on
+MASTER CAUTION lights illuminate
+@@The EWD shows the AIR PACK1 (2) OVHT warning message, in amber, MASTER CAUTION lights illuminate, FCV close automatically and the FAULT-light in the PACK1 (2) P/B comes on.
+
+If pack outlet temperature indication on BLEED Page abnormal high, which of the followings can cause
+Failure of Pack Inlet Temperature sensor
+@@Failure of Pack Discharge Temperature Sensor or wrong install between Pack Discharge Temperature Sensor and Water Extractor Temperature-Sensor
+Failure of the Pack Discharge Temperature Sensor
+
+Emergency air supply system are ensure by
+One Emergency Ram Air Inlet (ERAI) door
+One ERAI actuator
+@@One ERAI check valve, One ERAI actuator, One Emergency Ram Air Inlet (ERAI) door.
+
+The REGUL FAULT alarm is displayed mean that
+Pack has to be switched OFF in flight
+@@Pack is still available in flight with degraded performance.
+Reset switch has to be use immediately
+
+ERAI door open automatically when
+The two air conditioning packs are not in operation
+Emergency descent (more than 2000 ftm - cabin vertical speed)
+@@All Above
+
+Which component to control ERAI door automatically
+@@From Cabin Pressure Control System (CPCS) application to FWD Outflow Valve Control Unit (OCU)
+From Cabin Pressure Control System (CPCS) application to AFT Outflow Valve Control Unit
+Directly from Cabin Pressure Control System (CPCS) application
+
+Inflight ERAI door open manually when
+The pilot decreases the A/C altitude to less than 10000 feets
+The RAM AIR P/BSW has to be push to open
+@@All Above
+
+In the air conditioning system, which answer is corrected? (A)
+@@Two FCV, one active and one standby
+One FCV
+Two FCV, both operated the same time
+
+How does the overboard valve of the Avionic Ventilation System operate?
+On ground the overboard valve is in fully open position.
+In flight configuration, the overboard is in the closed position.
+@@Both answers are correct
+
+Which purpose of the Pre-Mixer Unit?
+@@Prevent Ice Accretion
+Redure noise make by ice inside Mixer Unit
+Prevent Overpressure in Mixer Unit
+
+What data is used by the ASCU to detect the ice build-up in the condenser?
+The Pack discharged temperature.
+@@The Pack discharged delta pressure.
+The water extractor temperature.
+
+When is the Compartment Air Extraction Fan running?
+When aircraft energized
+@@Aircraft on ground and in flight untill defined altitude
+When galley equiment operated
+
+Which function for Supplemental Cooling System (SCS)?
+Maintain and cooling Pack Bay Compartment.
+Main cooling for avionic system
+@@Maintains at low temperature the air in the trolleys of the galleys
+
+On Avionic Equiment Ventilation System if one Extraction Fan inoperative then what happen?
+Both Overboard Valve and Inboard Valve Fully Open
+@@Remain Extraction Fan increase it’s speed
+Overboard Valve party open and Inboard Valve Fully Closed
+
+When Ditching P/B set at ON Position, which component follow is closed?
+FCV, Avionic Overboard Valve, Avionic Inboard Valve
+Ram Air Inlet Door, Outflow Control Valve
+@@FCV, Ram Air Inlet Door, Avionic Overboard Valve, Outflow Control Valve.
+
+Which item follow can reset via PACK1(2) RESET SW on overhead panel? (A)
+Related VCS application, ASCU
+@@ASCU 1(2), related ACS application
+Pack controller 1(2)
+
+CSAS is operated in following modes:
+Standby mode on ground, Direct bleed mode in flight.
+Standby mode on ground, Boosted mode in flight.
+@@Standby mode on ground, Direct bleed mode in flight or Boosted mode in flight.
+
+In standby mode of CSAS:
+@@The CSAS is electrically energized but is not supplied with bleed air, CSAS inlet valve is closed.
+The CSAS is electrically energized but is not supplied with bleed air, CSAS inlet valve is opened.
+The CSAS is electrically energized and is supplied with bleed air, CSAS inlet valve is closed.
+
+In direct bleed mode of CSAS:
+The CSAS is supplied with bleed air, the CSAS inlet valve is in the closed position and the turbine valve is in the closed position.
+@@The CSAS is supplied with bleed air, the CSAS inlet valve is in the open position and the turbine valve is in the closed position.
+The CSAS is supplied with bleed air, the CSAS inlet valve is in the open position and the turbine valve is in the open position.
+
+In boosted mode of CSAS:
+The CSAS inlet valve is closed and the turbine valve is.
+The CSAS inlet valve is open and the turbine valve is closed.
+@@The CSAS inlet valve and the turbine valve are opened.
+
+In unpressurized compartments ventilation subsystem:
+The Main Landing Gear Bay (MLGB) ventilation operates only on ground.
+@@The Main Landing Gear Bay (MLGB) ventilation operates only in flight.
+The Main Landing Gear Bay (MLGB) ventilation operates on ground and in flight.
+
+In CPCS system, on ground after first engine start, if at least one door is not closed and locked:
+@@The cabin pressurization is inhibited. The outflow valves are maintained open and the Packs are automatically set to off.
+The cabin pressurization is inhibited. The outflow valves are maintained close and the Packs are automatically set to off.
+The cabin pressurization is inhibited. The outflow valves are maintained open and the Packs are automatically set to on.
+
+The bulk cargo compartment heating subsystem has: (A)
+A pneumatic heater.
+@@An electrical heater.
+A pneumatic heater and an electrical heater.
+
+In Supplemental Cooling System (SCS), in case the overheat protection of coolant loop is degraded: (A)
+@@The level of degradation and affected galleys are indicated on the FAP.
+The level of degradation and affected galleys are indicated on the DISPATCH PAGE.
+The level of degradation and affected galleys are indicated on the FAP and DISPATCH PAGE.
+
+When the A/C is on ground the ACS application automatically stops the BULK cargo heating system if
+BULK Cargo door is open
+AFT Cargo door is open
+@@All Above
+
+For Filling SCS which purpose of the Interconnection Cable to connect between Ground Service Panel and Ground Service Equipment (A)
+Supply Electrical power for SCS
+@@Set the SCS from Standby to Servicing Mode
+Supply Electrical Power for Ground Service Equipment
+
+To control temperature of Pack Outlet then ASCU regulated which component?
+Pack Discharge Heating Valve
+Ram Air Inlet Actuator and Ram Air Outlet Actuator
+@@Temperature Control Valve and Ram Air Inlet Actuator, Ram Air Outlet Actuator
+
+On the overhead reset panel, when you pull PACK1 (2) Reset Pushbutton this mean reset which
+ASCU1(2)
+@@ASCU1(2) and relate ACS application in CPIOM
+ASCU1(2) and ACU1(2)
+
+For quickly control Pack Outlet Temperature, which component main control by ACSU
+RAM Air inlet Door Actuator and Ram Air Outlet Door Actuator
+@@Temp control Valve
+Temp Control Valve and Pack Discharge Heating-Valve
+
+Which unit is controlled the Emergency Ram Air Inlet Actuator in Auto mode?
+ASCU 1
+@@FWD Outflow Valve Control Unit
+Semi Automatic Control Unit(SACU)
+
+What is true regarding the operation of Flow Control Valves (FCV) on a PACK?
+@@Only one operates at a time and controlled by one channel of related ASCU.
+Both FCVs operate at a time and controlled by the related ASCU.
+Depending on failure condition one or both FCV can operate at a time.
+
+From Flight Crew Rest Compartment (FCRC) the air is extracted to
+The cabin crown area (passive extraction via positive pressure)
+The Compartment Air Extraction (CAX) pipe routing (active extraction).
+@@All Above
+
+Flight Crew Rest Compartment (FCRC) temperature control is managed by the Air Conditioning System (ACS) application hosted in two CPIOMs and...
+@@The LH Air Systems Control Unit (ASCU).
+The RH Air Systems Control Unit (ASCU).
+The LH Air Systems Control (ASCU) or The RH Air Systems Unit (ASCU) in turn
+
+The temperature control of Flight Crew Rest Compartment (FCRC) is inhibited by one or more P/B SWs in cockpit?
+HOT AIR 1 P/BSW on OFF position
+HOT AIR 2 P/BSW on OFF position
+@@HOT AIR 1&2 P/BSWs on OFF position
+
+From the Cabin Crew Rest Compartment (CCRC) the air is extracted to the cabin crown area through
+Passive extraction via positive pressure
+active extraction to the CAX pipe routing or to the In-Flight Entertainment Center (IFEC) extraction (if large IFEC rack option is installed)
+@@All Above
+
+The Cabin Crew Rest Compartment (CCRC) temperature control is managed by the ACS hosted in two CPIOMs and…
+The LH Air Systems Control Unit (ASCU).
+@@The RH Air Systems Control Unit (ASCU).
+The LH Air Systems Control (ASCU) or The RH Air Systems Unit (ASCU) in turn
+
+About aft galley heating,the cabin crew can also manually reset the aft galley electrical heater controller (EHC) on the FAPs when
+Aft Galley EHC Overheat (S/W)
+Heating Element Overheat (S/W)
+@@Outlet Air Overheat (S/W), Heating Element Overheat (S/W), Aft Galley EHC Overheat (S/W).
+
+What is (are) indication on COND ECAM PAGE show that all recirculation fans are working normally
+04 green color symbols
+02 green color arrows heading to mixer
+@@Nothing appears
+
+When VCS application control the recirculation fan speed through the CAN bus is not possible
+@@The VCS application controls the fans through the CRDCs at default speed.
+The recirculation fan stop
+The recirculation fan operate at half speed
+
+The Flight Guidance and Envelope System (FGES) is hosted in each
+@@Primary flight control Computer (PRIM)
+SECONDARY FLIGHT CONTROL COMPUTER
+FMS
+
+The FGES functions related to the A/C control are as follows:
+Autopilot (AP), Flight Director (FD), Autothrust (A/THR).
+@@Flight Envelope (FE), Autopilot (AP), Flight Director (FD), Autothrust (A/THR).
+Flight Envelope (FE).
+
+The computation order of the position for the control surfaces on the three axes (pitch, roll, yaw) is function:
+Flight Director (FD)
+@@Autopilot (AP)
+Flight Envelope (FE).
+
+The functions give guidance orders used in manual control mode belong to
+@@Flight Director (FD)
+Autopilot (AP)
+Flight Envelope (FE).
+
+Which part of FGES controls the engine-thrust target N1 through the Propulsion Control System (PCS) system related to the position of the throttle control levers
+Autopilot (AP)
+Flight Envelope (FE).
+@@Autothrust(ATHR)
+
+In case of the AP is engaged
+Only the Side Stick Unit (SSU) is locked
+Only the rudder pedals is locked
+@@The Side Stick Unit (SSU) and the rudder pedals are locked
+
+The crew can manually disengage the A/THR as follows. He can:
+Push one of the two A/THR instinctive disconnect P/BSW on the throttle control levers or push the A/THR key on the FCU or select the A/THR function on the AFS CP BACKUP page of the MFD
+Set the throttle control levers to the idle position or set the two throttle control-levers to the reverse position
+@@Both a and b.
+
+Flight Management function is belong to
+PRIM
+@@FMC
+MFD
+
+Which of conditions the A/THR is disengaged?
+One of the two A/THR instinctive disconnect pushbutton-switches located on the throttle control levers (engines 1 or 2) is pushed
+The throttle control levers are set to the IDLE position.
+@@A or B are corrected
+
+In case of ATHR engaged but not active
+it manages the thrust
+@@the cockpit crews control the thrust through the throttle control levers
+the thrust of engine limit at idle position
+
+Weight and Balance Backup Computation (WBBC) is the function of
+@@FCDCs (Flight Control Data Concentrators)
+The Fuel Quantity Management System (FQMS)
+Flight Envelope (FE)
+
+Steering of the nose landing-gear wheels (auto-roll out function) through the WSCS (Wheel Steering Control System) is the function of: (level 1)
+Autopilot (AP)/Flight Director (FD)
+@@Autopilot (AP)
+Flight Director (FD)
+
+Detection of abnormal configurations is the function of
+Flight Management (FM).
+Autopilot (AP)/Flight Director (FD)
+@@Flight Envelope (FE)
+
+The HF and VHF communications use the HF and VHF radio frequencies to transmit the data to and from the ground facilities (airline and air traffic control) or another A/C. These data are
+Data transmitted and received through the Avionics Communication Routing System (ACRS) for data link functions
+Voice communications transmitted and received through the Radio and Audio Integrating Management System (RAIMS)
+@@Both A and B are correct
+
+The HF system installed on the A/C is used for
+@@The long-range voice and data communications (1600 nm)
+The short-range voice and data communications (250 nm)
+Data transmission to and from ACRS only
+
+The VHF system installed on the A/C is used for
+The long-range voice and data communications (1600 nm)
+@@The short-range voice and data communications (250 nm)
+Data transmission to and from ACRS only
+
+Where is location of High Frequency Data Radio (HFDR) antenna?
+In the avionics compartment
+In the pressurized area near the vertical stabilizer
+@@The lower front part of the vertical stabilizer section
+
+Which VHF system using for data transmission in normally?
+VHF 1
+VHF 2
+@@VHF 3
+
+The HF data transmission is automatically inhibited
+On ground by the LGERS ground signal
+During flight
+@@During engine start
+
+The HF transmission in voice and data mode is inhibited
+During flight
+@@On ground during fuel operations (refuel, defuel, transfer operations) through a specific signal from the Fuel Quantity and Management System (FQMS)
+During engine start
+
+How to make overrides inhibition of HF data transmission on ground?
+By select the data transmission override on OMT
+Can not override this inhibition
+@@By press the GND HF DATALINK Push button
+
+If there is a failure of one serviceable VHF transceiver
+Flight crews can manually switching to hot spare transceiver
+@@An automatic reconfiguration occurs on the hot spare transceiver
+All VHF connection will be lost
+
+How to logs on the SATCOM system
+It automatically logs on when the A/C electrical network is energized with the A/C position available from the Air Data/Inertial Reference System (ADIRS) and if the A/C is under the satellite network coverage
+It can be manually logged on through the selection of the log-on command on the related SATCOM menu page on the Radio Management Panel (RMP)
+@@Both A and B are correct
+
+How many External Power Receptacles (EXT PWR RCPTs) are available to connect one or two 115VAC 400Hz three-phases GPUs and to supply the aircraft electrical network on ground?
+1
+@@2
+3
+
+The minimum rating of each GPU must be
+@@90KVA
+110KVA
+220KVA
+
+External power “AVAIL” information of the GPU is shown in the cockpit on the “ELEC” panel and on the
+Nose wheel steering box
+@@External power Panel
+Integrated Refuel Panel
+
+The status and parameters of the external power supply is shown on
+@@The ELEC AC page of the ECAM SD.
+The ELEC DC page of the ECAM SD.
+The CB page of the ECAM SD
+
+The function of the ATUs is to change
+The 230VAC into 115VAC
+The 115VAC into 230VAC
+@@Both A and B
+
+In normal configuration, the VFGs or the APU generator supply the aircraft electrical network
+115VAC
+@@230VAC
+28VDC
+
+The Starter Generator (SG) of APU has
+@@A start function and an electrical power-generation function
+A start function only
+An electrical power-generation function only
+
+The frequency of APU starter generator is
+Variable from 360Hz to 800Hz frequency
+@@400Hz constant frequency
+115Hz constant frequency
+
+On ELEC panel the DRIVE P/BSW controls
+The thermal disconnection of the VFG
+The exciter generator cut off.
+@@The mechanical disconnection of the VFG.
+
+The FAULT legend of the DRIVE P/BSW comes on when
+@@The VFG is mechanically defective
+The VFG is electrically defective
+The VFG is electrically or mechanically defective
+
+In case of VFG is disconnect from engine accessory gearbox and If the troubleshooting is satisfactory.
+These VFG must be replace by the new one
+These VFG can be reconnect to the gearbox with the related reset pushbutton on the ELEC panel
+@@These VFG can be reconnect to the gearbox with the related reset handle
+
+After the VFG has an automatic thermal-disconnection
+@@These VFG must be replace by the new one
+These VFG can be reconnect to the gearbox with the related reset pushbutton on the ELEC panel
+These VFG can be reconnect to the gearbox with the related reset handle
+
+The main function of a TR is to convert
+115 VAC to 28VDC
+230 VAC to 115 VAC
+@@230VAC to 28VDC
+
+How to do the reset of the TR protection functions?
+@@On the overhead panel, on the RESET sections, TR1 and TR2 switches are used
+By the Reset P/B on the front face of TRs
+By OMT
+
+The TOWING ON BAT section of the maintenance panels can give the charge level of
+Battery 2 only
+@@Battery 1 only
+Both batteries
+
+Which case the Ram Air Turbine (RAT) will be automatic deployed?
+Loss Green hydraulic pressure
+@@Total Engine Flame Out (TEFO) or Loss of Main Electrical Supply (LMES)
+Loss of both Hydraulic pressure
+
+How to deploy the RAT manually?
+The flight crew can push the guarded MAN ON pushbutton switch
+The flight crew can active in MFD
+@@The flight crew can push the guarded RAT MAN ON pushbutton switch
+
+For a de-energized aircraft
+@@It is possible to deploy the RAT on the ground, because the auto/manual solenoid is supplied from EMER HOT BUS 2.
+It is not possible to deploy the RAT on the ground
+It is possible to stow the RAT on the ground
+
+Where is RAT install?
+On the Left hand belly fairing
+@@On the Right hand Belly fairing
+On the Left hand Number 4 flap track fairing
+
+What is the function of static inverter?
+It changes the 28VDC from emergency battery 1 into single phase 230 VAC 400Hz
+@@It changes the 28VDC from emergency battery 1 into single phase 115VAC 400Hz
+It changes the 28VDC from emergency battery 1 into three phases 230 VAC 400Hz
+
+The EPDCs and CBPs are installed
+In the cabin and cargo compartments
+In the bulk cargo compartments
+@@In the avionics compartment
+
+The Secondary Power Distribution Boxes(SPDBs) are installed
+@@In the cabin and cargo compartments
+In the bulk cargo compartments
+In the avionics compartment
+
+EPDC1 and EPDC2 supply 115VAC and 28VDC electrical power from the EPGS to the SPDBs to supply the cabin and cargo loads. There are:
+7 SPDBs for cabin and 7 SPDBs for cargo
+4 SPDBs for cabin and 8 SPDBs for cargo
+@@8 SPDBs for cabin and 4 SPDBs for cargo
+
+When the A/C receives GND PWR to energize only system for ground service, the mechanic can use
+GND SVCE CTL Switch installed on the EXT PWR RECEPTACLES and on cabin door 1L
+@@GND SVCE CTL Switch installed on the nose landing gear and on cabin door 1L
+GND SVCE CTL Switch installed on the nose landing gear and on Integrated Refuel Panel
+
+To do the servicing of the oil systems of the VFGs
+@@it is necessary to open the left fan-cowl door for access
+it is necessary to open the right fan-cowl door for access
+it is necessary to open the left C-duct for access
+
+To keeps the VFG oil in a correct temperature range, oil of VFG must be thermal exchange with
+FCOC
+ACOC
+@@Surface Air/Oil Heat Exchanger (SAOHE)
+
+For each VFG, a magnet that collects metal particles is installed
+On the separate chip detector
+@@On the drain plug
+On the SAOHE
+
+At the end of VFG oil servicing procedure
+@@The oil level must be near the top of this green are
+The oil level must be near the top of this red area.
+The oil level must be near the bottom of this green area.
+
+Re-engagement of a disconnected unit is a ground operation conducted with the VFG installed while
+The engine is running
+@@The engine is stopped
+The engine is run above idle speed
+
+The CBP include following protection and/or switching devices
+Classic CB and RCCB
+@@Classic CB and SSPC
+RCCB and Contactors
+
+Power used to stow the RAT is the
+@@Green Hydraulic System
+Yellow hydraulic System
+Both a an d b
+
+RAT heater operation when
+RAT extend and in flight
+Rat extend and on ground
+@@RAT Stow and Inflight
+
+VFG Low Oil Lever trigged when
+In flight
+@@On Ground and after 6 min after Engine Shutdown
+On ground and engine running
+
+The Power Distribution Maintenance Interface (PDMI) is used for maintenance. The PDMI can be operated:
+@@Only on the ground through the related ELEC REMOTE C/B CTL pushbutton switch set to ON
+Only in flight through the related ELEC REMOTE C/B CTL pushbutton switch set to ON
+On the ground or in the flight through the related ELEC REMOTE C/B CTL pushbutton switch set to ON
+
+The ESN standard parts are identified by
+Blue identification labels and sleeves
+Red identification labels and sleeves
+@@Green identification labels and sleeves
+
+Related to Cockpit Seats. Which answers follow corrected?
+Two symmetrical seats, third occupant with a mechanical control, fourth occupant without
+Two symmetrical seats,third and fourth occupant with a mechanical control
+@@Two symmetrical seats with electrical and mechanical control, third occupant with a mechanical control, fourth occupant without adjustment
+
+Third Occupant Seat has:
+@@Only mechanical controls
+Mechanical controls and electrical controls.
+Only electrical controls.
+
+The side stick armrests (Captain and First Officer seats) are:
+@@Symmetrical for the Captain and First Officer
+Asymmetrical for the Captain and First Officer.
+Interchangeable for the Captain and First Officer.
+
+The captain and First Officer Seat Backrest adjusment(Recline Function) by..?
+@@Mechanical
+Electrical
+Electrical and Mechanical
+
+Lavatory Door(s) can be:
+@@Unlocked and opened from the outside of the lavatory.
+Unlocked and opened from the insideside of the lavatory only.
+Locked from the outside of the lavatory.
+
+Which type follow for LAV Door?
+Single Door and Double Door
+@@Single Door and Bi Folding Door
+All Above
+
+Razor Socket in the Lavatories are supply by
+Power source 115V,50HZ
+@@Power source 115V,60HZ
+Power source 115V,variable frequency
+
+How many position for Cockpit Sliding Table?
+@@Stowed, Deployed with two position
+Stowed and Deployed at one position
+Deployed with two position
+
+What is purpose of the coding solution on the backboard(Slide Raft)?
+@@Prevent Slideraft install incorrect position
+Marking align of slideraft during installation
+All above
+
+What is the maintenance precaution of slideraft before its installation on the Door?
+@@Check one pin lock release mechanism shaft and other one lock inflation valve/regulator
+Check one pin lock Inflation Valve/Regulator
+Check one pin lock Inflation Valve/Regulator and door in disarm postion, Door damper actuator de- activated.
+
+Relate to ELT System, which answer is corrected?
+@@ELT Transmit two frequency of distress signals and a digital message
+ELT Transmit three different discrete signals
+ELT system transmits on 3 frequencies(Civil, Military, Satellite)
+
+How to de-activated ELT System for maintenance?
+Set Control Switch on ELT to TEST/RESET Position
+@@Set Control Switch on ELT to OFF position
+Set Control Switch on ELT to Arm Position
+
+Cockpit escape hatch can manually open it from…?
+From outside and inside A/C
+Only from inside A/C
+@@From outside and inside A/C with standard tool
+
+How many evacuation path to escape from cockpit in an emergency?
+Through the cockpit door
+Through the cockpit door and escape hatch, slide window
+@@Through the cockpit door and escape hatch
+
+Escape slideraft is inflate by
+The gas reservoir
+The aspirators
+@@All Above
+
+If an overheating of seat actuation system is detected at First and Business Class Seats:
+@@The system is automatically switched off until affected unit is cooled down,
+A failure will be sent to IFE (In-Flight Entertainment) network,
+The seat actuation system should be deactivated.
+
+If there is GNC (Galley Network Controller) failure, the related GAINs (Galley Inserts) are in stand-alone mode and:
+@@Only the primary GAINs are operational (secondary GAINs are in standby),
+Both the primary GAINs and secondary GAINs are operational,
+Both the primary GAINs and secondary GAINs are inoperative.
+
+Where are Onboard Information Services (OIS) keyboard installed?
+On the main instrument panel.
+@@On the sliding table of the pilot.
+On the center pedestal.
+
+Where are Emergency oxygen containers installed?
+@@On the passenger service channel.
+On the ceiling panel.
+Under the passenger seat.
+
+WHICH COCKPIT SEATS HAD MECHANICAL CONTROL ?
+@@CAPT SEAT, F/O SEAT AND 3rd OCCUPANT SEAT
+CAPT SEAT, F/O SEAT AND 4th OCCUPANT SEAT
+CAPT SEAT, F/O SEAT.
+
+WHICH AXIS OF THE THIRD OCCUPANT SEAT CAN CONTROL?
+The horizontal motion is only in forward and aft direction
+The horizontal and lateral motion
+@@The horizontal motion is only in forward and aft direction and the Vertical motion.
+
+WHICH COCKPIT SEAT CAN NOT ADJUSTABLE CONTROL?
+CAPT SEAT, F/O SEAT AND 4th OCCUPANT SEAT
+CAPT SEAT, F/O SEAT.
+@@THE 4th OCCUPANT SEAT
+
+IN CASE OF THE SLIDING TABLE STUCK IN DEPLOY POSITION, A/C CAN BE DISPATCH WHICH CONDITION? (A)
+Keep the sliding table in these postion
+@@The sliding table must be remove for deactivation purpose
+Aircraft can fly in good weather condition only.
+
+THE SLIDE CASE LOCK TYPE OF DECORATIVE PANEL IN CABIN CAN BE UNLOCK BY: (A)
+Specific tool
+@@non specific tool
+Pull panel which strong force.
+
+HOW TO REMOVE THE PASSENGER SERVICE CHANNEL(PSC) IN TRAIL?
+Remove the bolt and nut which keep the PSC in trail
+Push the PSC upward the trail
+@@use allen key tool
+
+WHICH AREA IN CABIN HAD NON TEXTILE FLOOR INSTALLED ?
+Below the dry area
+@@Below the wet area
+Below the business area
+
+HOW TO CONTROL THE RECLINE FUNCTION OF THE ECONOMY SEAT CLASS?
+Thought electrical push button in seat arm rest
+Thought the hydraulic lock mechanism.
+@@Thought A recline lock mechanism (hydro-lock) which remotely controlled by a recline control pushbutton.
+
+How to control the First and Business Class Seats Power supply function?
+@@Thought the SPDBs
+Thought the RCCBs
+Thought the relay
+
+How to to deactivate the business seat actuation system,
+By Power off switch in FAP
+@@By a power-off switch is installed under the seat.
+By IFE control center
+
+In FCRC There is an emergency exit hatch installed on the rear part of the working area. The emergency exit is closed by a panel with (A)
+an composit solid panel
+an alluminum panel.
+@@an integrated rapid decompression panel
+
+The CCRC has one emergency exit hatch installed at the front end of the aisle to the forward bunks and opening into
+The cargo area
+@@The cabin area
+The galley area
+
+Which of sentense is correct?
+@@All galleys in all installation areas have direct interfaces to the aircraft
+All galleys have not direct interfaces to the aircraft
+Only AFT galleys have direct interfaces to the aircraft.
+
+The functions of the GNCs are : (A)
+network monitoring, data transfer of the related GAINs.
+local power supply management of the related GAINs.
+@@Both answers are correct.
+
+The power supply for GAIN control via
+@@RCCB
+SSPC
+Both answers are correct.
+
+For escape slide/raft, in the disarmed mode: (A)
+@@The girt bar stays with the aircraft door.
+The girt bar is attached to the fuselage floor fitting.
+The girt bar is stowed below cabin attendant seat.
+
+For escape slide/raft, in the armed mode: (A)
+The girt bar stays with the aircraft door.
+@@The girt bar is attached to the fuselage floor fitting.
+The girt bar is stowed below cabin attendant seat.
+
+The escape slide/raft packboard is attached to the door (A)
+With a one-point attachment.
+With a two-point attachment.
+@@With a three-point attachment.
+
+The cockpit escape facilities include an escape hatch and an escape rope. (A)
+@@The escape rope is in a stowage compartment adjacent to the escape hatch.
+The escape rope is stowed below Third Occupant seat.
+The escape rope is stowed below Fourth Occupant seat.
+
+The rapid decompression system for the cabin: (A)
+@@Is integrated into the sidewall module just above the floor.
+Is integrated into decompression panels in FWD cargo compartment.
+Is integrated into decompression panels in AFT cargo compartment.
+
+If there is a rapid decompression in the cabin area, the cockpit door RDP (rapid decompression panel)
+@@Opens into the cabin are
+Opens into the cockpit area.
+Stays at closed & locked position.
+
+To open the Overhead Stowage Compartment (OHSC), a manual actuator remotely controls the catcher of the two bin lockers by cables
+If the remote control fails for bin lockers, there is not any emergency override mechanism to unlatch the catcher.
+@@If the remote control fails for bin lockers, there is an emergency override mechanism on each locker to unlatch the catcher with a tool.
+If the remote control fails for bin lockers, there is an emergency push button on each locker to unlatch the catcher.
+
+Each Engine fire and overheat detector is made up of?
+A sensing element and electrical connector assembly
+@@A sensing element and responder assembly
+A loop and responder assembly
+
+To do the operational test of the APU Fire-Extinguishing System
+The APU MASTER SW P/B must be push to ON
+@@No need to push ON APU MASTER SW
+Only push and hold the TEST P/B
+
+The function of the flow metering system of LDCC fire extinguishing is
+Makes sure that the agent of bottle 1 is released slowly
+@@Makes sure that the agent of bottle 2 is released slowly
+Makes sure that the agent of bottle 1 & 2 are released slowly.
+
+Which the function of the diverter valve in the LDCC fire extinguishing
+@@Supplies the extinguishing agent from the two bottles to the FWD or the aft/bulk cargo compartment
+Isolate the extinguishing agent between two bottles during discharge
+Supply the extinguishing agent from FWD Bottle to FWD Cargo and AFT Bottle to Aft/Bulk Cargo
+
+Related to Extended Range Operations for Two-Engine Aeroplanes (ETOPS), which answer corrected?
+Size of the two fire extinguishing bottle different
+@@Size of the fire extinguishing bottle 2 different
+Not Related to fire extinguishing bottle
+
+Relate to Diverter Valve in the LDCC Fire Extinguishing, which answer corrected
+@@Each Diverter Valve outlet hasa cartridge with two squibs
+Diverter Valve is Ball Valve type, actuation by Electrical actuator
+Diverter Valve is shuttle Valve type, mechanical operation
+
+Which area in a/c to protect for Fire and Overheat?
+Engines, APU
+@@Engines, APU, MLG Bay
+Engines, APU, MLG Bay, Cabin, Cargo
+
+Which the Function of the Conversion Module?
+@@Change the analog signals to digital signals
+Supply Electrical Power to Fire Loop
+exchange data to monitor the fire detectors
+
+How to test smoke system
+@@Perform test thought OMT
+Push Smoke Test Pushbutton on Overhead panel
+Both above
+
+Which one is controlled Smoke Detection System in Normal operation?
+SDF1 and SDF2 in operation the same time
+@@SDF1 is in Operation and SDF2 in Standby
+SDF1 is in Operation and SDF2 in Hot Standby
+
+How to reset a spurious Lavatory Smoke ?
+Reset SDS 1 and 2 On Overhead Panel
+Reset SDF 1 and 2 on overhead panel
+@@Reset SDS 1 and 2 on overhead panel or SMOKE Reset hardkey on FAP
+
+When you Push and Hold Fire Test Pushbutton on the overhead panel, on the FIRE section of panel 245VM, that mean?
+@@Operational check of MLG-BAY, APU and Engine Fire Protection System
+Operational Check of APU or Engine Fire Protection System
+Operational Check of APU, Engine Fire Protection System and Cargo Fire Protection System
+
+Which power supply to APU Fire Extinguishing Bottle Cartridge?
+@@28VDC EMER HOT Bus 1 to Squib 1, 28VDC EMER HOT Bus 2 to Squib 2
+28VDC busbar DC EMER 1 to Squib 1, 28VDC busbar DC EMER 1 to Squib 2
+28VDC EMER HOT 1 to Squib 1, 28VDC Normal Bus to Squib 2.
+
+Are there how many independent loops of fire detectors installed on each engine
+@@loop A and loop B
+Only Loop A
+Only Loop B
+
+The engine fire protection system has how many subsystems
+An engine fire-detection subsystem
+@@An engine fire-detection subsystem and An engine fire-extinguishing subsystem
+No subsystems
+
+Each Engine fire detector has:
+@@A sensing element and A responder assembly
+Two sensing element and A responder assembly
+A sensing element and Two responder assembly
+
+In the conventional servo control actuator
+@@The servo valve decides the direction and movement speed of actuator
+The rotation direction and rotation speed of the pump decide the direction and movement speed of actuator
+The servo valve or the pump will decide the direction and movement speed of actuator
+
+In the EHA(electro hydraulic actuator)
+The servo valve decides the direction and movement speed of actuator
+@@The rotation direction and rotation speed of the pump decide the direction and movement speed of actuator
+The servo valve or the pump will decide the direction and movement speed of actuator
+
+In the EBHA
+The servo valve decides the direction and movement speed of actuator
+The rotation direction and rotation speed of the pump decide the direction and movement speed of actuator
+@@The servo valve or the pump will decide the direction and movement speed of actuator
+
+Which control surfaces can be actuated by EHA
+Inboard ailerons, outboard ailerons, elevators, rudder
+Inboard ailerons, outboard ailerons, elevators, rudder, spoilers
+@@Inboard ailerons, elevators, rudder
+
+Which control surfaces are actuated by EBHA
+Inboard ailerons, elevators, rudder
+Rudders, elevators
+@@Spoilers number 05
+
+The normal control laws supply protections:
+@@Load factor protection, angle of attack protection, high speed protection, bank angle protection
+Load factor protection, angle of attack protection, low speed protection, bank angle protection
+Load factor protection, angle of attack protection, low speed protection, high speed protection, bank angle protection
+
+All PRIMs are available and PRIM1 is master
+Only PRIM1 make the computation for orders and sends to other flight control computers.
+@@All flight control computers make the computation but only PRIM1 sends order to other control computers.
+Flight control computers do not in charge of computing order.
+
+How PRIMs consolidate data from ADIRU
+They make comparison data from ADIRU with ISIS and RGAUs
+They make comparison data from ADIRU with ISIS and 4th AOA probe, RGAUs
+@@They make comparison data from ADIRU with ISIS and 4th AOA probe
+
+The roll control is performed by
+The ailerons, the spoilers 4 to 7
+The ailerons, the rudder, the spoiler 4 to 7
+@@The ailerons, the spoiler 3 to 7
+
+In normal operation each outboard aileron is actuated
+@@By two servo controls in active mode at the same time
+By two servo controls, one servo control in active mode and the other in soft damping mode
+By two servo controls, one servo control in active mode and the other in hard damping mode
+
+In normal operation, the inboard aileron is operated by
+@@The servo-control in active mode, the EHA in hard damping mode
+The servo-control in active mode, the EHA in soft damping mode
+The servo-control in hard damping mode, the EHA in active mode
+
+If one servo-control actuator of rudder fails
+@@Both servo-control actuators operate in the damping mode, The EHA becomes active
+The fail one will in damping mode, the remain servo and EHA are in active mode
+EHA is in active mode, both servo-control actuators operate in hard damping during cruise, soft damping in take-off and landing
+
+PDFU is linked to the rudder pedals
+Provides pilot feel with resistance related to A/C speed
+@@Provides pilot feel with resistance related to pedals moving speed
+Provides pilot feel with resistance related to A/C altitude
+
+The force that pilots need to move the rudder pedals is
+@@Created by pedal damper and friction unit( PDFU), and pedal feel and trim unit ( PFTU)
+Controlled by PRIMs through PDFU and PFTU
+Proportional to A/C speed
+
+The computers control the trim motors inside PFTU
+SEC1, SEC2, SEC3
+@@SEC2, SEC3
+PRIM2, SEC2, PRIM3, SEC3
+
+The rudder trim control panel (selector and reset pushbutton) is inhibited
+@@When AP is engaged.
+In cruise
+In descent
+
+De-trim function activated
+@@When auto trim THS lost, the pitch trim switches can control the elevators
+To inhibit the controlling THS from pitch trim switches when A/C in flight
+To enable pitch trim switches take over control THS from EMCUs( electric motor control unit)
+
+When all PRIMs and SECs cannot control THS
+The signal from pitch trim switches sent EMCU to trim THS
+The signal from pitch trim switches sent directly to THS motor for pitch trim function
+@@The signal from pitch trim switches sent to BCM to trim Elevator
+
+If one stabilizer electrical motor inoperative
+The THS actuator moves at haft speed
+@@The THS actuator moving speed does not change
+The THS actuator will be locked
+
+Two Power Off Brake of electric motors that installed on gear box of THS actuator
+@@Both must be released for normal operation of THS
+One released is enough for normal operation of THS
+None of above
+
+The speed brakes are automatically retracted
+If the thrust levers are applied above Maximum Continuous Thrust (MCT)
+If the stall protection is activated
+@@If the thrust levers are applied above Maximum Continuous Thrust (MCT) or the stall protection is activated
+
+The operation modes of spoiler servo-controls
+The active mode, damping mode
+The active mode, maintenance mode
+@@The active mode, anti-extension mode, maintenance mode
+
+If engine fan cowls were opened
+@@slat extension is inhibited
+slat extension can be carried out with observation from ground
+slat retraction happen normally
+
+Flap wing tip brake
+To lock and to hold the system if there is specific failure
+To enable the operation of inboard and outboard flaps independently
+@@To lock and to hold the system if there is specific failure and to enable the operation of the inboard and outboard flaps independently
+
+The slat PCU is composed of
+@@An electric motor and a hydraulic motor
+Two electric motor
+Two hydraulic motor
+
+Slat half speed configuration is engaged when
+A loss of one SFCC slat channel
+A loss of the hydraulic power
+@@A loss of electrical power supply, A loss of one SFCC slat channel, A loss of the hydraulic power.
+
+Slat system jamming
+Detected by comparing signal from FPPU( feedback position pick up unit) and APPU( asymmetry position pick up unit)
+@@Detected by comparing signal from FPPU and TSU( torque sensor unit)
+Detected by comparing signal from APPU and TSU
+
+With both hydraulic system loss
+The driving of flap system loss
+@@Flap can be driven by ADGB( active differential gear box)
+The flap PCU( power control unit) and ADGX still can drive the flap
+
+Flap transmission jamming is detected
+@@By signal from OTSSUs(Outboard Transmission Speed Sensor Units) and FPPUs( Feed Back Position Pick Up Unit)
+By signal from FPPUs and SPPUs( Station Position Pickup Unit)
+By signal from FPPUs, OTSSUs, SPPUs
+
+When flap moving
+The spoiler will be controlled by PRIMs or SECs to move up or down in relation to flap position
+@@The spoiler and droop panel will moved accordantly
+The spoiler and droop panel will be controlled by PRIMs or SECs to move up or down in relation to flap position
+
+How does the EHA(electro hydraulic actuator) operate
+@@The EHA operation is activated in case of hydraulic and/or
+The EHAs are used when loss of electric control from computer.
+The EHAs are used as a conventional actuator.
+
+In PFCS backup system
+Only BCM is a Line Replaceable Unit
+Only BPS is a Line Replaceable Unit
+@@Both BCM & BPS are Line Replaceable Units
+
+What type of A350 Wing tip brakes
+@@A power-off brake.
+A pressure-off brake.
+A power-on brake.
+
+If the PRIM1 does not receive all the necessary data:
+The law master computer is lost
+SEC1 will takes-over all functions of PRIM1 & takes control of associated actuators
+@@PRIM2 becomes the Master computer with the higher law available
+
+For the flaps, the rigging can be done
+In the actuator itself only.
+On the link between the actuator and the flap surface only.
+@@In the actuator itself and on the link between the actuator and the flap surface.
+
+When flap moving
+The spoiler will be controlled by PRIMs or SECs to move up or down in relation to flap position
+@@The spoiler and droop panel will moved accordantly
+The spoiler and droop panel will be controlled by PRIMs or SECs to move up or down in relation to flap position
+
+Which power source is supplied for BCM when the aircraft electrical power lost:
+Electrical power from RAT
+Electrical power from HOT BUS
+@@Electrical power from an own electric generator that operate by the yellow hydraulic power
+
+Which computer computes the command, control laws and generates the surface deflection orders in normal condition
+3 PRIMs
+@@Master PRIM1
+3 PRIMs & 3 SECs
+
+If both flap PCU motors are inoperative
+The SFCC1 can only control the outboard flaps (moved by the ADGBs).
+@@The SFCC2 can only control the outboard flaps (moved by the ADGBs).
+The SFCC1 or SFCC 2 can control the outboard flaps (moved by the ADGBs).
+
+The ADGBs are part of the flap actuation system. If necessary, they are used:
+To operate the inboard flaps independently from the outboard flaps.
+@@To operate the outboard flaps independently from the inboard flaps.
+To operate the inboard and the outboard flaps together.
+
+Centre tank is designed with the forward extends out to engine
+To create an aerodynamic shape.
+To enlarge its capacity.
+@@To protect the outer tank if the engine parts fall out during flight.
+
+How the collector boxes maintainfuel for feeding the wing pumps
+Fuel from outer tank flows into collector box by gravity.
+@@The clack valves fitted in collector box let fuel only flow into from the outer tank.
+Both of above.
+
+If fuel gets into the vent surge tank
+@@It drains back to wing tank through non-return valve.
+It is sucked to wing tank by jet pump.
+Air pressure on the surge tank will push the fuel back to wing tank.
+
+If the tank venting system fail to work what can happen
+Damage to the tank and aircraft structure due to differential pressure between outside and inside the tanks.
+Fuelling may not carry out.
+@@Both of above.
+
+Vent pipe of centre tank goes
+@@To the left vent surge tank.
+To the right vent surge tank.
+To both sides vent surges tank.
+
+The structure of fuel quantity management system
+With the computer FQMS, it does the measurement, management and monitoring.
+@@With in-tank equipment, TWDCs, IRP, software in CPIOMs.
+Both of above.
+
+Overflow and low level signal shown on CDS
+Normally sent from FQMS software in CPIOMs to AFDX network then to CDS.
+Can be sent directly from TWDC to network then to CDS for back up.
+@@Both of above.
+
+FQMS side one and side two change over
+After landing gear lever moves away from the down position.
+When landing gears up and locked.
+@@When condition of the active side becomes worse than the standby side
+
+The Tank Wall Data Concentrator has function
+Calculate fuel quantity and send to CDS.
+@@Calculate fuel quantity as back up and shown on IRP when GFLI function selected.
+Interface between FQMS and CDS.
+
+IRP is powered
+@@When A/C energized and IRP access panel is opened.
+A/C energized and refuel mode is selected from cockpit.
+When BAT1 pushbutton on Electrical panel is pushed.
+
+Water-scavenge jet pump operates
+As electrical pump.
+@@By using motive pressure from related engine feed pump.
+By using motive motion from related engine feed pump shaft.
+
+Water-scavenge jet pump function
+To prevent large quantity of water at the bottom the tank.
+To keeps the unusable fuel in tank to a minimum
+@@Both of above.
+
+Pressure Holding Valve function:
+Allows fuel from the wing tank to supply the engines when the centre tank pumps are in operation.
+@@Prevents air in centre tank from going into the feed pump during suction feed.
+Both of above.
+
+The center tank pumps override the wing tank pumps by
+Pump designed with outlet pressure of centre pump greater than wing pumps
+By pressure holding valve
+@@By pressure limiting valves that limit pressure of wing pumps below pressure of center pump.
+
+The center pump is being inoperative, it will auto stop when
+Slat/flap not at zero position
+Centre tank gets low level.
+@@All of above.
+
+Can the center pumps run independently from FQMS
+No
+@@Yes with center pump pushbutton and center pump manual override pushbutton are pushed.
+Yes if The flaps/slats control lever is set to the ZERO position
+
+The cross feed valves open automatically when
+A/C in electric emergency configuration which lets to shut off right wing pumps for saving electrical power.
+The A/C altitude higher than a specific value at which the air resistance is low
+@@Sum of both conditions above.
+
+How many fuel cross feed valves
+One
+@@Two in parallel.
+Two in series.
+
+Indication on cross feed valve pushbutton when they are selected open automatically.
+@@The ON lights are off and OPEN lights are green.
+The ON light are on and the OPEN lights are off
+The ON lights are one and OPEN lights are green.
+
+The cross feed valve can be deactivated
+@@In close position.
+In open position.
+Either in close or open position.
+
+Standby pumps are designed to run automatically
+When main fuel pump changes to low pressure.
+5 minutes auto running for testing on ground when pushbutton are pushed in.
+@@Both of above.
+
+Fuel scavenge valve will close in cases
+Centre tank is empty in flight
+@@Fuel in Wing tanks are above low level
+Either above
+
+APU is running, the APU fuel pump will be off
+When fuel pressure from engine gallery sufficient.
+@@When fuel pressure from engine gallery insufficient.
+APU vent pushbutton is pressed.
+
+With the APU “feed line damage wires” damaged
+The APU isolation valve and low pressure valve will close
+The APU fuel pump is not affected, it continues running
+@@The APU isolation valve, low pressure valve will close and APU pump will stop.
+
+The “ Ready to refuel” light, adjacent to refuel/defuel coupling comes on
+@@When the cockpits refuel is selected.
+When the mode selector is selected to auto refuel position.
+When the IRP access panel is opened.
+
+The refuel isolation valve
+Electrical controlled and fuel pressure operated
+Controlled from a manual override button and operated by fuel pressure.
+@@Either above.
+
+Gravity fuel transfer from wing tank to center tank
+@@By opening inlet valves of wing tank and center tank
+By opening the inlet valve of center tank and keep inlet valve of wing tank close.
+By releasing the L(R) TK XFR pushbutton.
+
+When the APU master switch is set to OFF and the APU fuel-vent P/B in APU area is pressed:
+@@the APU fuel pump ON; APU isolation valve and APU low pressure valve OPEN
+the APU fuel pump OFF; APU isolation valve and APU low pressure valve OPEN
+the APU fuel pump OFF; APU isolation valve and APU low pressure valve CLOSE
+
+Engine Fuel Low Pressure Shut Off Valve shall be Closed when?
+Mater Switch at ON position
+@@Master Switch at ON position and Engine Fire P/B released
+Master Switch at OFF position and aircraft De-Energized.
+
+The refuel/defuel inlet valves can be controlled
+automatically by FQMS on ground for refueling and in flight to do a gravity transfer from the wing fuel tanks to the center fuel-tank
+Manually on ground by switches on IRP only
+@@Manually in flight to do a gravity transfer from the wing fuel tanks to the center fuel-tank
+
+On A350 Main Hydraulic Power.Which answer is right
+Three Hydraulic System(Green, Yellow, Blue)
+Two Hydraulic System(Green, yellow) with Operating pressurization 3000 psi
+@@Two Hydraulic System(Green, Yellow)
+
+Green Hydraulic System Supply to which system
+Nose LDG and Related Door, Main LDG and Related Door,Flight Control
+@@Main LDG and Related Door, Flight Control and RAT Retraction
+Main LDG and related Door,AFT Wheel Brake(5, 6, 7, 8), Steering System
+
+Hydraulic System Reservoir is Bootstrap Type?What the mean to pressurized hydraulic reservoir to prevent pump cavitation
+Using Air come from Bleed System
+@@Using outlet Hydraulic Pressure
+Using air from GSE
+
+Hydraulic System Accumulator is pre-charge by
+Nitrogen air with pressure relate to temperature
+Hallo Filled
+@@Filled Helium and no maintenance during service life
+
+Put the Hydraulic Systems in the Depressurized-for-Maintenance Configuration with the Reservoir Depressurized
+You can manual turn De Press Knot on relate Reservoir
+Push De-Press Switch on related GSP
+@@All above
+
+Principle of the De Pressurized Hydraulic Reservoir
+Release Pressure from Reservoir Pressurized Chamber
+Connect two Reservoir Chamber together
+@@Non above
+
+How many way to filling hydraulic system
+Two, filling by A/C Hand Pump and Hydraulic Ground Cart
+@@Two, filling by A/C hand Pump and Gravity
+Three, filling by A/C hand pump, gravity and hydraulic ground cart
+
+Which component maintain pressurized in side reservoir
+@@pressure maintaining unit
+bootstrap-type reservoir
+system accumulator and pressure maintaining unit
+
+To keep hydraulic Temperature in corrected limit, system using heat exchanger for
+@@Cooling hydraulic fluid and heated fuel
+Cooling hydraulic fluid
+Cooling fuel and heated hydraulic fluid
+
+Which Hydraulic Flow in hydraulic system was be cooling by fuel
+Return Flow
+Engine Driven Pump Case Drain Flow
+@@Supply flow
+
+Engine Fire Shut Of valve control by
+@@Manual
+Automatic
+Manual and Automatic
+
+De-Pressurization Mode of the Engine Driven Pump can be control by
+Manual
+@@Auto
+Manual and auto
+
+When Pilot push ENG GREEN (YELLOW)/SUPPLY Pushbutton in flight
+Fire Shut Of Valve Closed
+Fire shut of Valve Closed and can open again in flight by push ENG GREEN(YELLOW)/SUPPLY Pushbutton
+@@Fire shut of Valve Closed and cannot open again in flight
+
+When Fire P/B operate
+Fire Shut Of Valve Closed
+Fire shut Of Valve Closed and EDP go to standby mode
+@@Fire Shut Of Valve Closed and Cannot Open again in flight
+
+When you push GREEN(YELLOW) Pump on Overhead Panel to OFF Position then
+EDP go to Depressurized mode
+EDP Disengagement
+@@EDP Pump Stop supply
+
+Hydraulic Electrical Pump can control operate
+On ground
+In flight
+@@both
+
+Which purpose of the isolation valve on yellow hydraulic system
+Isolate hydraulic supply to nose landing gear in flight
+@@Isolate hydraulic supply to flight control when cargo door operation
+Isolate hydraulic supply to heavy user
+
+Engine Driven Pump can declutch from gearbox
+Yes by using PUMP P/B relate in cockpit overhead panel
+@@Yes, on ground only
+No
+
+Which mode for Hydraulic Electrical Pump
+@@Auto, Normal, Abnormal
+Auto, manual.
+Auto, Manual, Abnormal
+
+The “RSVR LEVEL LO” indication in amber, when the hydraulic fluid level
+@@Hydraulic Quantity in reservoir reduce reach LO
+Hydraulic quantity in reservoir less than full level 5 litter or more
+Hydraulic quantity in reservoir remain 5 litter
+
+When the EMP is started for cargo door operation or accumulator reflation, you can supply hydraulic pressure to flight control by
+Push the manifold isolation switch on the GSP
+@@Not able to open manifold isolation valve
+EMP started will to supply to flight control system
+
+Which the necessary condition for Electrical pump operation in normal mode
+Engine not running, A/C On ground
+no fault detect by MCPU or CRDC
+@@both above
+
+The ground test for WIPS valve opening time is limited to
+@@20 seconds
+25 seconds
+30 seconds
+
+After testing the period time WIPS is inhibited for system distribution cooling down is:
+@@10 minutes
+15 minutes
+20 minutes
+
+The WIPS application controls the wing anti-ice valve via:
+@@Torque motor(TM)
+Solenoid(SOL)
+Shut-off motor
+
+The Bleed Air Monitoring(BAM) application controls the wing anti-ice valve by:
+Torque motor(TM)
+@@Solenoid(SOL)
+Shut-off motor
+
+Function of the wing ice protection monitor temperature sensor
+@@It is used on ground only for overheat detection
+It is used in flight only for overheat detection
+Its signal is used to control the Torque motor
+
+Closure of the wing ice protection valve is:
+Indirectly controlled by the BOMU and directly by the WIPS application through the CRDCs
+@@Directly controlled by the BOMU and indirectly by the WIPS application through the CRDCs
+Directly controlled by the BOMU and the WIPS application through the CRDCs
+
+The engine Nacelle Anti-Icing (NAI) protection system prevents ice build-up by using hot bleed air from:
+The engine compressor (IP8) bleed port
+@@The engine compressor (HP3) bleed port
+Downstream of MPV
+
+Engine NAI systems has two valves, PRSOV and a PRV, in normal operation:
+@@The PRSOV also acts as a backup pressure regulator when the PRV has failed.
+The PRV also acts as a backup pressure regulator when the PRSOV has failed.
+The PRSOV and PRV act independent depend on engine power setting.
+
+Engine Anti-Ice System inoperative the maintenance action required is:
+@@PRSOV is secured in closed position
+PRV is secured in closed position
+Both valves are secured in closed position
+
+The windows anti icing/defogging system can be operated in:
+@@Two modes: automatic or manual
+Only automatic mode
+Manual mode can only be activated when automatic mode failed
+
+The WHC regulates the temperature of the cockpit windows based on the temperature value it receives from one of the three temperature sensors. When one the temperature sensor defective.
+@@The related WHC automatically uses data from one of the other sensors.
+Manually switch to the other sensor on OMT
+Manually switch to the other sensor on the window
+
+Which is the Overheat condition of the cockpit windows:
+The temperature of one of the cockpit windows is more than 35 deg.C
+The temperature of one of the cockpit windows is more than 42 deg.C
+@@The temperature of one of the cockpit windows is more than 60 deg.C
+
+The control panels used in the A350 cockpit are
+Integrated Control Panels (ICPs)
+Standard control panels (VUs).
+@@Both a and b
+
+The FIN numbers of ICP are
+@@xxxVM.
+xxxVU.
+xxxVT.
+
+For the internal communication inside the CDS, each DU is connected to AFDX and the following number of CAN buses
+1
+@@2
+3
+
+Each Display Unit of the CDS hosts the following software and files
+Applications related to EFIS and ECAM
+remote user application definition files and database
+@@Applications related to EFIS and ECAM, remote user application definition files and databases
+
+In relation to the DU location in the cockpit, each function is activated or not through
+@@pin programming.
+Software of each DUs
+Dedicated positions in the OMT
+
+In case of loss air cooling capacities is sensed by the cooling effect detectors
+The CDS control to turn of the DUs
+@@The CDS control to reduce brightness of the DUs
+The CDS control to increase brightness of the DUs
+
+In normal configuration, if the DISPLAY CYCLE P/B is used, the following will occur
+The CAPT OIS will be switch to MFD
+The F/O OIS will be switch to MFD
+@@There is no effect because this P/B is deactivated in normal configuration
+
+The HMI between FWS and the Crew is done through the
+@@ECAM Control Panel
+MFD
+EFIS Control Panel
+
+A FWS Level 3 alert is
+an abnormal situation of the A/C for which crew awareness and subsequent corrective or compensatory crew actions are necessary
+a configuration for which the crew monitoring and also crew action can be necessary
+@@An A/C emergency situation that requires immediate crew action
+
+During Level 2 alert: Master Caution, Caution message, system page and a
+Repetitive chime
+Master Warning
+@@Single Chime
+
+If a flight phase computation failure occurs, the FWS will select by default the following flight phase
+Phase 1
+Phase 2
+@@Phase 8 cruise
+
+The Guarded P/B “EMER CANC” on the ECP is used to
+Clear the ECAM warning messages
+@@Stop audio signal associated to a triggered warning
+Stop the Master caution light
+
+The Audio Warning generated by the FWS and broadcast through the cockpit audio equipment come from the
+@@Audio Management Unit-AMU
+Loudspeaker
+MFD
+
+The priority between audio warnings from FWS and audio messages from AESS is managed as follows
+The AESS gives authorization or inhibition orders to the FWS
+@@The FWS gives authorization or inhibition orders to the AESS
+The FWS and AESS don’t have any priority
+
+If a Tail Strike event occurs during take-off or landing, the FWS will trigger a
+Master warning alert
+Tail Strike Alert with audio warning
+@@Tail Strike Alert with visual and aural messages
+
+The SSFDR automatically does the records that follow
+On ground, for the first five minutes after that the A/C electrical network is energized or On ground, with a minimum of one engine master switch ON or On ground, for five minutes after the last engine shutdown
+Permanently in-flight
+@@Both a and b are correct
+
+Changeover valve is used to isolate leak on
+NLG shock absorber
+MLG shock absorber
+@@Both NLG & MLG shock absorbers
+
+The LDG extension and retraction system is supplied by which hydraulic system
+Yellow hydraulic system for both NLG and MLG
+Green hydraulic system for both NLG and MLG
+@@Yellow hydraulic system for NLG and Green for MLG
+
+LGCIS 1 and LGCIS 2 use
+The same proximity sensors
+@@Their own proximity sensors
+Some of proximity sensors are used for both LGCIS
+
+The alternate extension system is operated(B1)
+Mechanically only
+Electrically only
+@@Electrically control and Hydraulically operated
+
+How many alternate power pack for the alternate extension system.(B1)
+One for the system
+One for NLG and Two for MLGs
+@@One for NLG and one for MLGs
+
+To set the LDG normal extension system after an alternate extension.(B1)
+Set the L/G GRVTY EXTN switches to the RESET position.
+@@Set the L/G GRVTY EXTN switches to the RESET position with Green and Yellow hydraulic systems are pressurized
+Set the L/G GRVTY EXTN switches to the OFF position.
+
+After the alternate extension system operates.(B1)
+Set the L/G GRVTY EXTN switches to the OFF position.
+@@Move the Ground Door Opening (GDO) control handles to the open
+Set the L/G GRVTY EXTN switches to the RESET position
+
+When the aircraft have rolled out with one main wheel fully deflated
+Re-inflate the wheel to maximum pressure and measure the tire pressure again the next day.
+Replace the wheel before A/C departure
+@@Replace wheel and the adjacent wheel
+
+The BRK system is supplied by which hydraulic system:
+@@The forward group (brakes 1 to 4) is supplied by the Yellow hydraulic system. The rear group (brakes 5 to 8) is supplied by the Green hydraulic system.
+The forward group (brakes 1 to 4) is supplied by the Green hydraulic system. The rear group (brakes 5 to 8) is supplied by the Yellow hydraulic system.
+All the brakes are supplied by either Yellow or Green hydraulic systems depend on brake mode.
+
+When the active BRAKES CTL channel changeover
+@@After each landing gear extension.
+After each flight.
+Right after the LDG control select to UP position
+
+When the HP Hydraulic power source is lost and only the accumulators is available(B1)
+@@Alternate braking mode with or without anti-skid is still available
+Only Alternate braking mode without anti-skid is still available
+Normal braking mode is still available
+
+The brake accumulators(B1)
+Can be re-charged with any times
+Can be re-charged with limited times
+@@Cannot be re-charged.
+
+The Brakes Control System (BRAKES CTL) controls
+@@The normal, the alternate braking modes.
+The normal, the alternate and the emergency braking modes
+The normal, the alternate, the emergency and the parking braking modes
+
+Brake To Vacate (BTV) function is belong to(B1)
+@@The normal braking mode
+The alternate braking mode
+The emergency braking mode
+
+The nose wheel steering system is supplied by which hydraulic system
+@@Green hydraulic system
+Yellow hydraulic system
+Independent hydraulic system
+
+The maximum angle deflections can reach from the hand wheels(B1)
+@@the maximum value is 72 degrees
+the maximum value is 60 degrees
+the maximum value is 70 degrees
+
+Automatic Differential Braking (ADB) mode will be activated when
+Normal braking mode failure
+Alternate braking mode failure
+@@Nose wheel steering actuation failure
+
+Automatic Differential Braking (ADB) mode is applied for(B1)
+All brakes
+@@Rear group (brakes 5 to 8) only
+Forward group (brakes 1 to 4) only
+
+To operate the NWS system on GND(B1)
+Open the engine oil pressure C/B
+Place an engine master lever to ON.
+@@Activate the NWS Side 1( 2) with BITE from the OMT
+
+Necessary configuration for operating the NWS system on GND(B1)
+Parking brake set to ON
+@@Parking brake set to OFF
+Pressurize the Green hydraulic system
+
+Can the maintenance personnel stay on the MLG doors to do maintenance tasks in the MLG bay: (level 1)
+No, the door uplock will be release
+Yes, when the MLG doors are closed
+@@Yes, when the MLG doors are closed & must be safetied with a safety pin
+
+How does the alternate steering mode works ?
+use a back-up mechanical steering system
+use alternate power packs
+@@use differential braking on the aft MLG wheels
+
+The hydraulic power for the alternate braking system is supplied by
+Yellow hydraulic system
+@@Brake accumulators
+The hydraulic reservoir inside the alternate power packs
+
+The Isolation valves cannot be energized to open position when:
+Aircraft is in flight and speed > 260 kts
+@@Aircraft is in flight (speed > 260 kts) and on the ground during take-off & landing
+Aircaft on Jacks with the LG “not on ground”
+
+To operate the Nose Wheel Steering
+It is necessary to be on the ground and have one of the Engine Master Lever 1 or 2 to ON.
+It is necessary to be on the ground and the yellow HP system pressurized.
+@@It is necessary to be on the ground and have one of the Engine Master Lever 1 or 2 to ON and the yellow HP system pressurized.
+
+Each hand wheel includes a “PEDAL DISC” P/B SW
+@@To isolate the steering system from the rudder pedals inputs.
+To isolate the steering system from the hand wheels inputs.
+To isolate the steering system from the hand wheels and rudder pedals inputs.
+
+In case of an oversteering
+A message on the WD is displayed, a flashing amber light is also illuminated in amber on the steering disconnect panel.
+A message on the WD is displayed, mechanical brackets located on the NLG break.
+@@A message on the WD is displayed, a flashing amber light is also illuminated in amber on the steering disconnect panel, mechanical brackets located on the NLG break.
+
+When the Anti-skid switch is set to ON, anti-skid function is available
+@@For the normal or alternate braking modes.
+For the normal or emergency braking modes.
+For the normal or alternate braking or the emergency braking modes.
+
+When the Anti-skid switch is set to OFF, the Anti-skid function is deactivated and
+All braking groups are in Alternate mode.
+All braking groups are in Alternate without antiskid mode.
+@@All braking groups are in Emergency mode.
+
+When c/o Brake Unit Deactivation, before the coupling is disconnect
+It is mandatory to set the parking brake lever to the “ON” position.
+@@It is mandatory to set the parking brake lever to the “OFF” position.
+It can be set the parking lever to the “ON” or “OFF” position.
+
+The ultimate braking mode is the parking brake mode when the aircraft moves
+@@It becomes “ON” when the pilots move the parking brake handle to “ON”, this mode has no anti- skid protection.
+It becomes “ON” when the pilots move the parking brake handle to “ON”, this mode has anti-skid protection.
+It becomes “ON” when the pilots move the parking brake handle to “OFF”, this mode has no anti- skid protection.
+
+Alternate braking accumulator
+@@Is of the maintenance-free helium pre-charge type.
+Is of the maintenance-free nitrogen pre-charge type.
+Is of the maintenance helium charge type.
+
+The normal LDG extension and retraction system is controlled by LGERS
+Yellow hydraulic system for both NLG and MLG.
+Green hydraulic system for both NLG and MLG.
+@@Yellow hydraulic system for NLG and Green for MLG.
+
+What is true regarding the alternate braking with anti-skid protection mode
+@@This mode is controlled by BCS( Braking Control System) applications and RBCUs( Remote Braking Control Unit) and has automatic or manual operating mode.
+This mode is controlled by BCS applications and RBCUs and has manual( pedal) operating mode only.
+This mode normally uses the dedicated hydraulic system pressure as actuation source.
+
+LGCIS side “in control” occurs at each time when
+@@The landing-gear selector lever is selected to the UP position
+The landing-gear selector lever is selected to the DOWN position
+LGCIS side 1 & side 2 control the system at the same time
+
+The movement of the LG lever from the DOWN to the UP position when the A/C is on the ground is prevented by
+LGERS applications that hosted in CPIOMs
+@@The baulk device
+The power supply 28 VDC from SSPCs & the ground signals from CRDCs
+
+LGCIS side 1 and side 2 receive and monitor the position and condition of the LG and Doors from:
+The same proximity sensors
+@@The different proximity sensors
+Some of proximity sensors are used for both LGCIS
+
+The ground door-opening handles are connected by the mechanical linkage to
+the bypass valves & the gear uplock assemblies.
+@@the bypass valves & the door uplock assemblies
+the vent valves & the door uplock assemblies
+
+Where are the pressures of brake accumulators indicated
+The brake accumulator pressure for each brake group is indicated on gauge located on Parking Brake control panel.
+The brake accumulator pressure for each brake group is displayed on Wheel SD page.
+@@Both above answers.
+
+The gear position indication for each gear is based on
+Proximity sensors of LGCIS “in control”
+@@A voting logic of the LGCIS 1 and 2 and independent circuits
+Proximity sensors of LGCIS 1 for LH MLG & LGCIS 2 for RH MLG
+
+In normal braking mode, when the pedals are operated, a mechanical input in proportion to the pedal deflection is sent to:
+BCS application that hosted in CPIOMs
+@@RBCUs
+BPTUs
+
+Where can the landing gear system status be monitored?
+On the Wheel SD page.
+On the lower part of PFD display
+@@Both on Wheel SD page and on PFD lower part
+
+The NWS( Nose Wheel Steering) system is actuated by
+@@The Yellow hydraulic system pressure.
+The Green hydraulic system pressure.
+The Yellow hydraulic system pressure in normal mode and the Green hydraulic system pressure in back up mode.
+
+To hold the MLG in the extended position by
+@@two side stays
+one side stay
+two lock stays
+
+How many mode of The Braking Control System (BCS)
+2
+3
+@@4
+
+What is prevent the loss of hydraulic system fluid :
+@@A fuse
+A check valve
+A Pressure Regulate valve
+
+In normal conditions, the extension and retraction system are
+hydraulically operated
+@@electrically controlled and hydraulically operated
+electrically controlled
+
+The sequence of the extension and retraction system is controlled by
+@@The Landing Gear Control and Indication System (LGCIS)
+CPIOMs
+Landing Gear Extension and Retraction System (LGERS)
+
+The "PARK BRAKE ON" light on the Nose Landing Gear comes on when:
+A/C de-energized and the parking brake is applied
+A/C de-energized and the "TOWING ON BAT" switch is pushed
+@@All of above
+
+The Cockpit dome lights are controlled by
+The DOME LT rotary knob
+A switch installed near the cockpit door
+@@Both A and B are correct
+
+How the flight crew members can adjust the brightness level of the dome lights?
+@@By the DOME LT rotary knob (installed on the CKPT LT section of the center pedestal)
+By the switch installed near the cockpit door
+Both A and B are correct
+
+When the dome lights are switched on via the switch installed near the cockpit door?
+The dome lights are set to the highest brightness level (100% of the full brightness)
+@@The dome lights are set to the low brightness level (5% of the full brightness)
+The dome lights are set to the Medium brightness level (50% of the full brightness)
+
+When the storm function is selected, the lights that follow are set at full brightness:
+Dome lights, main instrument-panel lights, center pedestal light, outer CAPT side VU light
+@@Dome lights, main instrument-panel lights, center pedestal light, outer VU lights
+Dome lights, main instrument-panel lights, center pedestal light, outer F/O side VU light
+
+The pilots can change the lighting level (dim or bright) of all the annunciator P/BSWs of the cockpit in the VMs, VUs and lighted equipment through
+@@The ANN LT control switch on the overhead panel
+The Emergency light switch on the overhead panel
+The INTEG LT control on the center pedesta
+
+If a cabin decompression occurs, the cabin lighting general illumination gives
+@@Full brightness automatically (100%)
+10% brightness automatically
+50% brightness automatically
+
+The engines operate and the cockpit door is unlocked, the intensity of the spotlight in front of the cockpit door decreases automatically to
+Full brightness automatically (100%)
+@@10% brightness automatically
+50% brightness automatically
+
+In the cockpit, on the SIGNS panel, set the EMER EXIT LT toggle switch to ARM position:
+Which switches on manually the emergency lighting system
+Which switches off the emergency lighting system
+@@Which arms the emergency lighting system and switches on automatically in relation to some A/C configurations
+
+The EMER lighting system can be controlled (B1.B2)
+Manually
+Automatically
+@@Automatically and manually
+
+The purpose of EPSUs battery pack is
+Electrically supplies the emergency light components in case of emergency condition
+Electrically supplies the EPSU in case of emergency condition
+@@Electrically supplies the emergency light components in case of loss 28VDC Norm and Emer bus
+
+When the EMER EXIT LT switch is in the OFF position,
+@@It is possible to use the FAP/EMER key to set the emergency lighting system to the on or off position manually
+It is not possible to use the FAP/EMER key to set the emergency lighting system to the on or off position manually
+The emergency lighting system is in automatic operation mode
+
+Which application is used to control and monitor the exterior lighting system
+@@The ELCO
+The LGERS
+The SFCC
+
+The Runway Turnoff and Taxiing Lights can be switched on only when
+The NLG uplocked
+@@The NLG is downlocked
+A/C is in-flight
+
+After the removal/installation of a light component, which menu for the resetting to zero of the elapsed time counters?
+System test menu
+@@The Operational time reset menu
+Threshold modification
+
+The function of the Air Data/Inertial Reference System (ADIRS) is to compute :
+airdata, inertial reference.
+@@air data, inertial reference, A/C position and A/C time.
+air data, inertial reference, A/C position.
+
+The ADIRS is made of three subsystems which:
+@@operate independently and which are redundant.
+operate independently.
+operate independently and which are not redundant.
+
+The ADR part of each ADIRU receives the air data from one multifunction probe, two static probes, one Side Slip Angle probe and:
+@@one OAT1 probe for ADIRU1 and one OAT2 probe which is the same for ADIRU2 and ADIRU3.
+one AOA probe
+one OAT probe and AOA probe (connected to ADIRU1 only).
+
+The Multifunction Probe gives the AOA and:
+@@the Total Air Temperature (TAT), The total pressure (Pt).
+the Static Air Temperature (SAT), The total pressure (Pt).
+the Outside Air Temperature (OAT), The static pressure (Ps).
+
+The Probe de-icing is accomplished:
+@@either automatically or manually.
+Automatically.
+Manually by probes anti-ice P/B switch.
+
+On ground, the Probe anti-icing function is automatically operated when:
+At least one engine is running.
+From ADIRS, when the Ground Speed (GS) is more than 30 kts.
+@@At least one engine is running OR from ADIRS, when the Ground Speed (GS) is more than 30 kts.
+
+The alignment is the initialization mode for the IR part of the ADIRU. This mode operates : (A, B1,B2)
+with IRs pushbutton are pushed.
+with ADIRS pushbutton switches at NAV position.
+@@on ground only with a motionless condition.
+
+The standby navigation system has one standby magnetic compass, one ISIS unit (R/H ISIS unit is optional), and:(A, B1,B2)
+one standby pitot probe,one standby static probes.
+@@one standby pitot probe, two standby static probes.
+two standby pitot probe, one standby static probes.
+
+In automatic mode, the de-icing function of the standby probes are active if, in flight condition, the ISIS indicator detects a computed airspeed more than 50 kts or a ground speed more than 50 kts, or
+If ADIRU1 detects one engine in operation, or a ground speed more than 30 kts.
+@@f ADIRU1 or ADIRU3 detects one engine in operation or a ground speed more than 30 kts.
+If ADIRUs detects one engine in operation, or a ground speed more than 30 kts.
+
+The data computed by GNSS includes the position,the altitude, the time (Universal Time Coordinated (UTC)), :
+@@the ground speed.
+the air speed.
+the ground speed or the air speed.
+
+An Airport Navigation Function (ANF) application which is a part of the CDS core software, which:
+operates in all the DUs.
+@@only operates in the CAPT and F/O outer DUs.
+only operates in the CAPT and F/O inner DUs.
+
+The RA system is made of:
+@@three subsystems. Each subsystem includes: one transceiver, one transmission antenna, one reception antenn
+two subsystems. Each subsystem includes: one transceiver, one transmission antenna, one reception antenn
+three subsystems. Each subsystem includes: one transceiver, one dual antenna for transmission and reception.
+
+The ON BAT indicator in ADIRS Mode Selector Unit comes on when?
+@@One or more ADIRUs are supplied by batteries.
+You align ADIRUs with only batteries supplied.
+Battery is not be able to supply the ADIRUs.
+
+In case of loss of AIR DATA parameters on CAPT or F/O PFD and ND, the affected displays can showADR 3 DATA :
+Automatically
+@@By set AIR DATA selector switch.
+By setATT HDG selector switch
+
+When IR or ADR pushbutton on ADIRS control panel set to OFF:
+IR or ADR part is not power supplied.
+The ADIRU stop to compute and transmit the ADR or IR data to the aircraft systems.
+@@The ADIRU continues to compute ADR or IR data but does not transmit them to the aircraft systems.
+
+Where are the radio height data displays?
+PFDs.
+NDs.
+@@PFDs and NDs.
+
+Where are the RA transmission and reception antennas installed?
+@@at the bottom of the forward fuselage
+at the bottom of the rearward fuselage
+RA1 and RA2 antennas at the bottom of the forward fuselage, RA3 antennas at the bottom of the rearward fuselage.
+
+In the backup mode, the VOR frequency tuning and VOR course data can be:
+Tuning on RMP1, RMP2, or RMP3 through the NAV menu.
+Tuning on RMP1 for VOR1, RPM2 for VOR2 through the NAV menu.
+@@Tuning on RMP1 or RMP2 through the NAV menu.
+
+Where the DME data can be display?
+PFDs.
+NDs.
+@@PFDs and NDs.
+
+The DME data display on the ND when:
+The VOR or VOR-D key on the EFIS control panel is pushed.
+The mode selector switch on the EFIS control panel is set to ROSE or AR
+@@A andB
+
+Which is the Master AESU? (A, B1,B2)
+@@The AESU with the WXR/TAWS function group activated.
+The AESU with the TCAS/XPDR function group activated.
+Always is the AESU1.
+
+What do you do when the OFF position of one ADIRS selector switch is inoperative?
+@@Must deactivate related ADIRS selector.
+Must deactivate related ADIRU.
+Deferred IAW with MEL with no (M) procedure.
+
+Where is the ADIRU3 installed?
+@@In avionics compartment.
+In aft avionics rack.
+Between FWD ang AFT cargo compartment.
+
+To calculate the A/C position, ADIRUs used:
+FMS dat
+@@GPS dat
+ILS dat
+
+The angle of attach (AOA) parameter is sensed by:
+AOA sensor.
+AOA part of the MFP.
+@@AOA part of the MFP and additional AOA probe.
+
+Manual alignment of the ADIRUs is done through:
+@@FMS pages display on multifunction Display.
+ADIRS pushbutton switches at NAV position.
+IRS pushbutton switches are pushed.
+
+MMR transmit the following information to FGES:
+Position, Time, ground speed.
+@@ILS data
+Position, altitude, ground speed, time (UTC).
+
+The VHF ommidirectional Range Unit 1 receives the VOR signal from:
+@@A dual VOR antenn
+A single VOR antenn
+Two single VOR antenna
+
+The AESS can be controlled from the AESS control panel on pedestal and the:
+@@SUVR menu on the Multifunction display.
+SUVR menu on the OIS display.
+Only from the AESS control panel on pedestal.
+
+The weather radar predictive winshear system includes one WXR antenna assembly and:
+@@two applications installed in two AESUs.
+two application shosted in the AESU.
+two applications hosted in two CPIOMs.
+
+Safety precaution when working with oxygensystem
+Stop all refueling, all repairs on fuel and hydraulic systems
+Stop all procedures that use flammable material such as cleaning and de-icing materials. .Stop all operations that cause heat and flame (For example: drilling holes...)
+@@Both A and B are correct
+
+The flight crew oxygen system consists of
+The oxygen storage, The oxygen distribution
+The oxygen control and indicating
+@@All above
+
+The crew oxygen system gives protection to flight crew members from
+Hypoxia (in case of A/C decompression)
+Smoke and toxic gases
+@@Both A and B are correct
+
+Which answer correct related to Crew Oxygen system?
+One OSCM Application in operation, other one in standby
+@@Both OSCM applications work simultaneously and independently
+An OSCM Control and monitor the system
+
+The distribution circuit of each oxygen subsystem, which includes:
+A valve and a pressure reducer which are integrated in the cylinder assembly
+A distribution manifold, which supplies LP oxygen to the oxygen-mask stowage boxes via a crew shut-off valve and Two full-face quick-donning oxygen masks which are stowed in the oxygen-mask stowage boxes, in the cockpit
+@@All above
+
+Each cylinder assembly and its distribution manifold are connected to its related overboard discharge indicator to release the overpressure that comes from:
+The HP part
+The LP part
+@@The HP or LP part
+
+Each mask of crew oxygen system full-face quick-donning is equipped with a microphone for the cockpit communication, via:
+@@The RAIMS (Radio and Audio Integrating Management System)
+The AMU (Audio Management Unit)
+The Boomset
+
+Which the function of the Low Pressure Switch in Crew Oxygen System?
+Detected Low Pressure in oxygen distribution line
+Detected discharge status of the oxygen cylinder
+@@Detected Low Pressure in oxygen distribution line and confirm the position of the screw shut-off valve
+
+Where is the location of crew oxygens ?
+In the avionic compartment
+@@In the forward cargo compartment
+In the aft cargo compartment
+
+How to start the passenger oxygen system?
+Automatically, through the cabin pressure signal from the CPCS or through the atmospheric pressure transducer
+Manually, through the MASK MAN ON P/BSW
+@@Both A and B are correct
+
+How many input signal for automatic start of the passenger oxygen system?
+@@One input from CPCS and one from the atmospheric pressure transducer
+One input from CPCS
+One input from CPCS and one from MASK MAN ON P/B
+
+For passenger oxygen system, the system is reset
+By the manual OXYGEN RESET P/B SW on the central pedestal
+@@By the manual OXYGEN RESET P/B SW on the overhead maintenance panel
+Both answers are correct
+
+The passenger oxygen generator has an indicator dot on its starter side that shows its status:
+If the indicator dot is colored blue, the oxygen generator burned out
+If the indicator dot is colored pink, the oxygen generator is new or not used
+@@Both A and B are correct
+
+What is this mean if you see REGUL PR LO appear amber on Door page?
+The associated CSOV is in the closed position
+Low pressure is detected by the low pressure sensor(LPS) in the distribution line (47PSI)
+@@A or B
+
+Two Bleed Air System (BAS) applications
+@@Changeover After each flight or after failure
+Changeover Only after failure
+They work simultaneously
+
+The cross bleed valve is
+@@Electrically controlled, operated independently by two electrical motors.
+Solenoid controlled and pneumatically operated
+Electrically controlled, operated by one electrical motor.
+
+When the XBLEED selector is in the AUTO position, it will be closed automatically in case
+@@Both Engine Bleed Air System (EBAS) are operative in normal configuration, without APU bleed
+Air is supplied from the HP ground cart
+No bleed air is available.
+
+When all APU and ENGINEs bleed airs are available
+@@APU bleed having priority over engine bleed air.
+APU bleed will supply bleed air only if the X BLEED selector is selected OPEN
+APU bleed will supply bleed air only if the ENG BLEED pushbuttons are selected OFF
+
+The HPGC supply symbol (white GND and green triangle) comes into view in ENG BLEED page only when
+The A/C is on ground (input from LGERS) and there is no APU nor ENG bleed air supply
+The bleed ducts are pressurized (pressure above 20 psi).
+@@All of above
+
+Engine Bleed Air System (EBAS) is used for
+Bleed air pressure regulation (including HP/Intermediate Pressure (IP) transfer) and bleed air temperature regulation
+System monitoring and protections.
+@@All of above
+
+Location of the Precooler (PCE)
+On the pylon
+@@Right above engine core
+On the wing
+
+The fan air flow exiting the PCE is vented to
+@@The engine core zone and is subsequently vented overboard.
+Overboard through pylons outlets
+None of above
+
+To replace the PCE need the dedicated tool
+Due to the location
+Due to the weight
+@@Both of above
+
+On the BLEED page which valve are not displayed
+@@FAV and OPSOV
+MPV and OPSOV
+HPV and FAV
+
+When A/C inflight, at normal configuration, which valve ensure ENGINE BLEED system pressure regulation
+@@Manifold Pressure Valve (MPV)
+HP Bleed Valve (HPV)
+Fan Air Valve (FAV)
+
+In case of overpressure ( the MPV does not operate correctly), the ENGINE BLEED system protection is ensured by
+@@Backup a pneumatic protection is done by the overpressure shut-off valve
+Electrically controlled and pneumatically operated the overpressure shut-off valve
+Electrically controlled and pneumatically operated the fan air valve
+
+When A/C inflight, at normal configuration, which valve ensure ENGINE BLEED system temperature regulation
+Manifold Pressure Valve (MPV)
+HP Bleed Valve (HPV)
+@@Fan Air Valve (FAV)
+
+The functions of the overheat detection system (OHDS) are:
+Leak detection and leak isolation
+Leak detection and leak location
+@@Leak detection, leak isolation and leak location
+
+What is funtion of APU check valve
+@@Prevents reverse flow to the APU during engine bleed air or HP air ground cart operation
+There isnt APU check Valve
+Open when APU bleed on to supply air bleed to A/C
+
+What is one of funtion of MPV
+To active HPV when engine bleed PB on
+@@To ensure pressure regulation, when air is supplied from IP port (and HP port depending on air pressure value upstream)
+User for eng crank
+
+FAV is located on
+Pylon
+@@Engine core
+Fan case
+
+Can be deactivated FAV
+No, it alway be open
+@@can be deactivated using a manual locking device with a visual position indicator
+can be deactivated using a locking bolt tool
+
+How is Loop detection A and Loop detection B is monitored by
+Loop detection A is monitored by BOMU 1
+Loop detection B is monitored by BOMU 2
+@@Both A and B
+
+If the MPV pressure regulation fails, the overpressure shut-off valve limits the downstream pressure to a maximum value
+@@90 psi
+70psi
+80psi
+
+Which monitor and control the water system?
+The VTS software of CIDS
+@@The PWS function hosted in the CIDS
+The CPIOM
+
+Which the function of potable water pump?
+@@Increase the water pressure and to make the water circulation
+Reduce time for water refill
+Back up for air bleed source when it not avail
+
+How many pressure sources for potable water pressurization ?
+Bleed air or compressed air ground cart
+@@Bleed air or compressed air ground cart or A electrical water boost pump
+Bleed air or compressed air ground cart or electrical compressor
+
+Can you work on the toilet waste system and the portable system at the same time?
+Yes, the two systems are independent
+@@No, it can cause the contamination to the portable water system
+No, you can not use water car and waste car at the same time
+
+Can you set the water quantity at FAP at any time?
+Only when PWSP access door is closed
+Only when PWSP access door is opened
+@@Only when A/C is energized and fill-mode was not started at the PWIP
+
+Which level you can preselection on FAP?
+@@The value in steps of 10% of the total potable-water quantity, between 30% and 100%
+The value in steps of 25% of the total potable-water quantity
+The value in steps of 20% of the total potable-water quantity
+
+Which function of Thermostat control unit in lavatory?
+@@Control the faucet operation
+Control the toilet waste operation
+Control the lavatory lighting system
+
+What is aircraft configuration to refill the water tanks?
+@@It does not matter if the aircraft is energized or not
+You can not refill the water tanks if A/C have no electrical
+You can only refill the water tanks when Preselection unit is energized
+
+The VTS (Vacuum Toilet System) has two autonomous subsystems, which are divided into
+@@LH and RH subsystems
+FWD and AFT subsystems
+Subsystem 1 and subsystem 2
+
+When does the vacuum generator operate?
+@@On the ground or during low-altitude flight
+Aircraft is on ground and up to 18000 ± 700 ft
+Aircraft is on ground and up to 20000± 700 ft
+
+Which type sensor for waste tank?
+@@Capacitive meshes included in the waste tank walls
+Waste level sensor is a capacitive sensor and waste level transmitter measures the hydrostatic pressure of the tank content
+Waste level sensor is monitor by the VSC and waste level transmitter is monitor by PIM
+
+What happen in case of Waste tank full?
+@@Only an effect on the related subsystem (left or right subsystem)
+An effect on total system
+No effect on the system
+
+When does the VTS (Vacuum Toilet System) operates in GROUND SERVICE MODE?
+@@The door switch of waste service door send OPEN signal to the vacuum generators
+The door switch of waste service door send CLOSED signal to the vacuum generators
+The door switch of waste service door send FAIL signal to the vacuum generators
+
+In potable water system,when the Filling Mode is activated by the FILL button at the PWIP
+Fill/Drain valve opens, Bypass valve closes
+Fill/Drain valve closes, Bypass valve opens
+@@Fill/Drain valve opens, Bypass valve opens
+
+How many types are the CPIOM hardware there?
+@@Two types: Type H and type J.
+Seven types: H3, H4, H6, J1, J2, J5, J7.
+Only one type CPIOM.
+
+Which CPIOMs can be interchangeable with no core software loading necessary ?
+The same type CPIOMs.
+@@The same group CPIOMs.
+The same type or the same group CPIOMs.
+
+How many types are the CRDCs there?
+Two types: Type H and type J.
+Only one type.
+@@Two types: Type A and type B.
+
+Which CRDCs can be interchangeable with no core software loading necessary ?
+@@The same type CRDCs.
+The same group CRDCs.
+The same type and the same group CRDCs.
+
+The AFDX network is divided into:
+@@Two identical networks: Network A and Network B.
+Only one network.
+Network A and Network B, they are not identical.
+
+The CPIOMs software that are field_loadable are one core software, one resource BITE configuration table and:
+One configuration table.
+System software.
+@@One configuration table and System software.
+
+Where are the CPIOMs installed in?
+@@Main avionics compartment.
+Aft avionics Rack.
+Main avionics compartment and the aft avionics Rack.
+
+How to two A/C system applications hosted in the same CPIOM communicate with each other ?
+@@must do it through the AFDX network.
+do it through the internal Bus inside CPIOM.
+They can not communicate with each other.
+
+The interface between the active CIDS director and the passenger related functions is done:
+through the Decoder/Encoder Units (DEUs) type B.
+@@through the Decoder/Encoder Units (DEUs) type A.
+through the Decoder/Encoder Units (DEUs) type A and type B.
+
+The DEUs-A are connected to the directors through:
+@@a top line data-bus.
+a middle line data-bus.
+Enthernet bus.
+
+Which gives the address for the location of the DEU-A:
+a coding switch in DEU-
+@@a connection box which has a coding switch.
+the address for the location of the DEU-A is done through software.
+
+The interface between the active CIDS director and the cabin crew related functions is done:
+@@through the Decoder/Encoder Units (DEUs) type B.
+through the Decoder/Encoder Units (DEUs) type A.
+through the Decoder/Encoder Units (DEUs) type A and type B.
+
+The DEUs-B are connected to the directors through:
+a top line data-bus.
+@@a middle line data-bus.
+Enthernet bus.
+
+The cabin crew related functions is:
+@@Area Call Panels (ACPs), Attendant Indication Panels (AIPs), optional AAPs, handsets, and lavatory signs.
+Area Call Panels (ACPs), Attendant Indication Panels (AIPs), FAP, handsets, and lavatory signs.
+all the Passenger Service Units (PSUs) functions (PAX individual lighting and buttons, PAX signs and calls, and loudspeakers).
+
+The Cabin Assignment Module (CAM), which:
+@@contains the customized configuration data of the modified cabin layouts.
+stores prerecorded announcements, boarding music audio and announcement audio files.
+the software and configuration data.
+
+The cabin interphone is used for the communication between the cabin crew stations and:
+@@the cockpit and the cabin crew stations.
+the cockpit and the cabin crew stations, the service areas and cabin crew stations.
+the service areas and cabin crew stations.
+
+From the cockpit, the interphone communications are possible through the cockpit handset:
+the cockpit acoustic devices (boomset, microphone and boomset of the oxygen mask).
+@@the cockpit call panel, the cockpit acoustic devices (boomset, microphone and boomset of the oxygen mask).
+the cockpit call panel.
+
+The service interphone system is used for the communication between the service areas, :
+the cockpit and service areas, cabin crew stations.
+the cockpit and service areas.
+@@the cockpit and service areas, the service areas and cabin crew stations.
+
+The emergency EVAC signaling-system is active from:
+the cockpit
+from the cabin control panels
+@@the cockpit or from the cabin control panels
+
+How to start the Cockpit Door Surveillance System (CDSS)?
+Automatically started if someone tries to go into the cockpit with the keypad of the CDLS or from the privacy door locking system (optional).
+Manual activation, the cockpit crew uses the VIDEO key on the.
+@@automatically started if someone tries to go into the cockpit with the keypad of the CDLS or from the privacy door locking system (optional) and manual activation, the cockpit crew uses the VIDEO key
+
+In case the FAP is inoperative or the FAP screen is frozen, you can do a manual reset of the FAP by:
+@@Push and release the reset button (pinhole) with the TOOL-MANUAL RELEASE or with an applicable pin.
+Hard key FAP RESET on FAP.
+Manual reset of the FAP is impossible.
+
+The OMS applications are hosted in:
+ASFC.
+OSFC.
+@@ASFC and OSFC
+
+The maintenance applications are hosted in ASFC are in charge of maintenance of A/C system and:
+OSFC.
+ASFC and OSFC.
+@@ASFC itself.
+
+Which OMS application computes the A/C PFR?
+CMS- ACD.
+@@MCA.
+CMS- ACD and MCA.
+
+The OMS applications that are hosted in OSFC include:
+@@ADS, SDL, LMF, MCA and the option electronic logbook.
+ADS, DLCS-ACD, LMF, MCA and the option electronic logbook.
+ADS, SDL, LMF, CMS-ACD and the option electronic logbook.
+
+The data loading application used for field loadable software uploading in the OSFC is:
+@@The Simple Data Loader (SDL).
+DLCS-ACD.
+DLCS_ACD or SDL.
+
+The data loading application used for ACD and ASFC software uploading is:
+The Simple Data Loader (SDL).
+@@DLCS-ACD.
+DLCS_ACD or SDL.
+
+The OMS applications can be accessed from the OMT, the CAPT and F/O outer displays of CDS, :
+the optional Portable Multipurpose Access Terminals (PMAT)
+the flight attendant panels(FAP) and the airline cabin laptop (decreased functions).
+@@a and b.
+
+The CMS can be operates in:
+The ground mode and the flight mode.
+@@The normal mode (on ground and in flight) and the interactive only on ground.
+The normal mode only in flight and the interactive only on ground.
+
+The avionics computers and the ASCF field loadable software to be uploaded can be selected from:
+@@The inbox area and the repository area in the field-loadable software repository hosted in the ASFC.
+The inbox area in the field-loadable software repository hosted in the OSFC and the repository area in the field-loadable software repository hosted in the ASFC.
+The inbox area and the repository area in the field-loadable software repository hosted in the OSFC.
+
+After the uploading of a new software version, the previous software version is:
+@@Kept onboard a repository until configuration validation.
+Kept onboard a inbox.
+Will be erased.
+
+Aircraft Condition Monitoring System included two primary applications hosted in:
+@@Central Data Acquisition Unit (CDAU) and the ASFC.
+Central Data Acquisition Unit (CDAU) and the OSFC.
+The ASFC and the OSFC.
+
+The ACMS application that acquires the A/C system parameters and computes the related reports is:
+ACMS –SA hosted in the ASFC.
+ACMS real time hosted in CDAU and ACMS –SA hosted in the ASFC..
+@@ACMS real time hosted in CDAU.
+
+The entry into MEL is done through:
+ECAM warning.
+@@Dispatch massage.
+Fault code.
+
+The ways to get access to the MEL to determine the dispatch condition status related to the flight crew entry:
+Free access from the OMS documentation menu.
+Direct access to the MEL correlated entry from a dedicated hyperlink on the OMS Post Flight report (PFR) page.
+@@Free access from the OMS documentation menu or Direct access to the MEL correlated entry from a dedicated hyperlink on the OMS Post Flight report (PFR) page
+
+To get the “MAINTENANCE HOME PAGE” on the OIS displays, the operator must:
+Push the Shift and OIS MENU keys on the OIS keyboard, at the same time. 45-XX-01001-04CA-A: CMS/Operation, control and Indicating.
+Push the Ctrl and OIS MENU keys on the OIS keyboard, at the same time.
+@@First set the EFB/AVNCS selector switch to AVNCS, then push the Ctrl and OIS MENU keys on the OIS keyboard, at the same time.
+
+To get Access to Maintenance and Flight Crew Applications through the ASF Backup Menu: On the OIS keyboard or on the OMT keyboard:
+@@Push the Shift key and keep it pushed while you push the OIS Menu key.
+Push the Ctrl key and keep it pushed while you push the OIS Menu key.
+Push the OIS Menu key.
+
+The CMS-ACD application exchanges data with the avionics components through:
+The SDM which operates as firewall.
+@@The SCIs which operate as firewalls.
+The SCIs and SDM which operate as firewalls.
+
+The OMS applications can be accessed from these Human-Machine Interfaces (HMIs):
+The OMT, the CAPT and F/O outer displays of CDS.
+The OMT, the CAPT and F/O outer displays of CDS, the optional PMAT, the FAP (decreased functions).
+@@The OMT, the CAPT and F/O outer displays of CDS, the optional PMAT, the FAP (decreased functions) and the airline cabin laptop (decreased functions).
+
+The QAR data are :
+@@received from the Flight Data Interface Function (FDIF) which does the collecting of the mandatory Digital Flight Data Recording System (DFDRS).
+recorded on logic channels (100 channels max).
+received from the Flight Data Interface Function (FDIF) which does the collecting of all Digital Flight Data Recording System (DFDRS).
+
+The Standard B BITEs has specificitie(s):
+The fault messages are transmitted in plain English to the CMS.
+It only concerns only ARINC 429 subscribers.
+@@It concerns the A350 dedicated ARINC 429 and the AFDX subscribers.
+
+The OIS applications and related database are hosted in the equipment that follow:
+The Avionics Server Function Cabinet (ASFC), the Open world Server Function Cabinet (OSFC).
+@@The Avionics Server Function Cabinet (ASFC), the Open world Server Function Cabinet (OSFC), two Electronic Flight Bag (EFB) laptops (Commercial Off-The-Shelf (COTS) laptops).
+The Open world Server Function Cabinet (OSFC), two Electronic Flight Bag (EFB) laptops (Commercial Off-The-Shelf (COTS) laptops).
+
+The interface between the avionics system and the OIS is done:
+with SDM through AFDX, ARINC 429 or discrete links.
+with two SCIs and SDM through AFDX, ARINC 429 or discrete links
+@@with two SCIs through AFDX, ARINC 429 or discrete links
+
+The CAB DATA TO OIS P/BSW in OFF position:
+@@stops the communication from the IFE and Cabin Wireless LAN Unit (CWLU) to OIS.
+stops the communication from the AISD to the ACD IS.
+stops the wireless communication with Internet-protocol ground network.
+
+The OIS DATA TO AVNCS P/BSW in OFF position:
+stops the communication from the IFE and Cabin Wireless LAN Unit (CWLU) to OIS.
+@@stops the communication from the AISD to the ACD IS.
+stops the wireless communication with Internet-protocol ground network.
+
+The GATELINK P/BSW in OFF position:
+stops the communication from the IFE and Cabin Wireless LAN Unit (CWLU) to OIS.
+stops the communication from the AISD to the ACD IS.
+@@stops the wireless communication with Internet-protocol ground network.
+
+The wireless system has :
+The basic architecture gives a wireless access to the cabin crew.
+The basic architecture give a wireless connectivity to the passengers.
+@@The basic architecture gives a wireless access to the cabin crew and the optional architecture give a wireless connectivity to the passengers
+
+The wireless manager which is an application that controls and monitors the WLU and RF combiner:
+@@hosted in the OSFC.
+hosted in the CPIOM.
+hosted in the ASFC.
+
+The ATC system operates through an ATC data link application:
+@@hosted in a CPIOM.
+hosted in the OSFC.
+hosted in the ASFC.
+
+During Start the Electronic Flight Bag (EFB) Laptop, The START legend of the pushbutton switch on the laptop docking station goes off when:
+the related laptop docking station supplies electrical power to the EFB laptop.
+@@the USB connection is detected.
+the EFB page is shown on the related OIS display
+
+On the control panel of the laptop docking station: the OFF legend of the pushbutton switch is off indicates:
+@@the laptop docking station is electrically supplied.
+the laptop docking station is not electrically supplied.
+the related EFB laptop is operating.
+
+On the control panel of the laptop docking station, on the LAPTOP section, the START legend of the pushbutton switch comes on.
+the related EFB laptop is operating.
+the laptop docking station is not electrically supplied.
+@@the related EFB laptop is off.
+
+The EFB laptop is operating, when you the OFF pushbutton switch on the control panel of the laptop docking station:
+the related EFB laptop is off.
+@@the related EFB laptop is not electrically supplied by its laptop docking station. It is electrically supplied by its battery.
+the related EFB laptop is electrically supplied by its laptop docking station.
+
+Before you connect the EFB laptop to the laptop docking station for the first time, you must:
+@@start the laptop for correct recognition by the docking station.
+Do a reset of the laptop docking station.
+stop the laptop for correct recognition by the docking station.
+
+To check of the status of the avionics server function cabinet (asfc) modules:
+Directly on the ASFC in the Avionics Compartment.
+@@Get Access to the ASF CABINET STATUS Page through the ASF Backup Menu or directly on the ASFC in the Avionics Compartment.
+Get Access to the ASF CABINET STATUS Page through the ASF Menu or directly on the ASFC in the Avionics Compartment.
+
+When the Aircraft is Energized from the Batteries, can you to open the PDMMF application?
+@@Yes, by push the REMOTE C/B CTL pushbutton switch and on the OMT, get access to the “PDMMF BACKUP MENU” page through the ASF backup menu.
+Yes, by push the REMOTE C/B CTL pushbutton switch and on the OIS, get access to the “PDMMF BACKUP MENU” page through the ASF backup menu.
+Impossible.
+
+You can do the import of software components from the USB mass-storage device on:
+@@The OMT.
+The OIS display. Messages on the OMT through a USB Device.
+The OMT or OIS displays.
+
+When the Aircraft is Energized from the Batteries, to open the EFB application:
+@@set the OIS/AVNCS/EFB control switch to EFB, push the CAPT (F/O) OIS ON CENTER pushbutton switch (the ON legend comes on).
+set the OIS/AVNCS/EFB control switch to EFB, the “EFB Monitoring Page - A350” page comes into view on OMT.
+Impossible due to the CAPT and F/O OIS displays are not electrically supplied when the aircraft is energized from the batteries.
+
+To do the BITE Test of the OSF: On the “MAINTENANCE HOME PAGE”, select:
+“System report/Test& Scanning” then select ATA 46.
+“Open-World System Report/Test”.
+@@Menu, on the “Additional Functions” pull-down menu, select: “Open-World System Report/Test”.
+
+To Reset of the Cabin and Maintenance Onboard Information System (OIS), on the overhead panel, on the RESET section of panel 232VM:
+Pull the OIS AVNCS switch, wait three seconds approximately then Push the OIS AVNCS switch.
+@@Pull the OIS CAB & MAINT switch, wait three seconds approximately then Push the OIS CAB & MAINT switch.
+Pull the OIS AVNCS switch and OIS CAB &MAINT switch, wait three seconds approximately then Push the OIS AVNCS switch and OIS CAB & MAINT switch.
+
+There are two LEDs on the STATUS key to give the status of the printer, when the amber LED is off and the green LED flashes:
+@@the printer receives Ethernet dat
+the printer is unserviceable.
+the printer is on.
+
+The function of the Inert Gas System (IGS) is to decrease the oxygen concentration in the
+Wing tanks only.
+Center tank only.
+@@All the tanks.
+
+The function of the Air Separation Modules (ASMs)
+Release of Oxygen Enriched Air (OEA)
+Release of Nitrogen Enriched Air (NEA)
+@@Collect of Nitrogen Enriched Air (NEA)
+
+The air that goes into the IGGS(Inert Gas Generation System) comes from:
+Ambien air.
+@@Conditioned Service Air System (CSAS).
+None of above.
+
+The IGGS operates
+In flight only
+All time
+@@On ground to test system or in flight
+
+Temperature Isolation Valve(TIV)
+Electrically controlled and operated
+@@Electrically controlled and pneumatically operated
+Pneumatically controlled and operated
+
+Which valve has mechanical visual position-indicator
+Temperature Isolation Valve(TIV)
+Dual Flow and Shut-Off Valve(DFSOV)
+@@Both of them
+
+Where are the IGGS pallets located
+@@In wing leading edges
+In FWD cargo
+In pack compartments
+
+The IGGS starts to operate
+@@Automatically when it is available.
+Command by crew when it is available.
+Command by Fuel Quantity and Management System (FQMS) when it is available.
+
+The main features of the APU HGT-1700[A] are:( B1)
+@@1 stage Load Compressor, 2 stages engine compressor , 3 stages engine turbine and Accessory Gearbox .
+1 stage Load Compressor , 3 stages engine compressor ,2 stages engine turbine and Accessory Gearbox .
+1 stage Load Compressor , 2 stages engine compressor, 1 stage engine turbine and Accessory Gearbox .
+
+Where are the APU Start Power Unit (SPU) and Starter Generator Control Unit (SGCU) located?(B1)
+In the aft cargo compartment.
+In the bulk cargo com partment.
+@@In the forward avionic compartment.
+
+The APU is suspended in tail cone by means of:(B1)
+@@4 mounts.
+3 mounts.
+5 mounts.
+
+The APU air intake actuator maneuvers the intake flap between how many positions?(B1)
+2: Open and Closed.
+3: fully Open, partially open, Closed.
+@@3: Open(open in flight), Open( open on Ground), Closed.
+
+What does the ECB use to cut-off the power supply to the actuator when the air intake reaches the end positions?(B1)
+@@Position feed back from LVDT.
+Position feed back from RVDT.
+Position feed back from internal switches.
+
+Can the air intake flap actuator operate if it has electrical failed?(B1)
+Can not.
+It has a manual opening lever.
+@@It has a manual 1/4 inch hex drive
+
+What power does the Starter Generator Control Unit( SGCU) manage to utilize the APU start?(B1)
+AC power from Aircraft busses.
+DC power from Aircraft busses.
+@@AC or DC power from Aircraft busses
+
+What is true regarding the APU Starter/Generator supply?
+90 KVA , 115 VAC.
+120 KVA, 115 VAC.
+@@150KVA, 230 VAC.
+
+The APU Starter/Generator( SG) is cooled and lubricated which is:(B1)
+Independent from other APU systems.
+@@Shared with APU oil system.
+Shared with APU fuel system.
+
+What is the function of The APU Start Power Unit(SPU) ?(B1)
+It converts 230VAC to 115VAC voltage to supply the SGCU for APU start.
+@@It converts batteries DC power (28VDC) into a higher DC voltage (270VDC) to supply the SGCU for APU start.
+It converts 115VAC to 230VAC voltage to supply the SGCU for APU start.
+
+What is the APU Starter/Generator duty cycle?
+2 attempted starts maximum in any case, then a 1 hour cool down period is required prior to the next attempted start.
+@@3 attempted starts , a 30 second delay between them, then a 1 hour cool down period is required prior to the next attempted start.
+4 attempted starts totally, then trouble shooting if the last attempt is not successful.
+
+What is the ECB location?
+Forward Avionic compartment.
+Aft cargo compartment.
+@@Rearward of bulk cargo compartment.
+
+When is the ECB powered?
+@@The A/C is energized.
+The A/C is energized and Master switch “On”.
+The A/C is energized from the external power cart.
+
+From where is the APU emergency shutdown can be manually initiated?
+Cockpit Overhead Panel, EXT PWR Receptacle, Integrated Refuel Panel.
+@@Cockpit Overhead Panel, NLG Services Panel, Integrated Refuel Panel.
+Cockpit Overhead Panel, NLG Services Panel, EXT PWR Receptacle.
+
+What is true regarding the APU start modes?
+APU start sequence is same on ground as in flight.
+@@Auto start is initiated by ECB automatically in case of In flight Total Engine Flame Out (TEFO).
+APU can be auto or manual start on ground.
+
+In which case does the ‘FAULT’ light illuminate on APU Master Switch?
+@@In the event of a critical failure detected during the B.I.T or A protective shutdown ( Auto or Emergency Shutdown ).
+In the event of coming fuel pressure lower than limit.
+In the event of anoil level lower than limit.
+
+If APU Data Memory Module (DMM) shows problems :(B1)
+You could swap DMMs between APUs for trouble shooting.
+@@You have to try with new one.
+You could try with used serviceable DMM.
+
+When lube filter or SG scavenge filter is clogged:(B1)
+The APU will shutdown automatically in any case.
+The APU will shutdown automatically if in flight.
+@@The APU will shutdown automatically if on ground.
+
+The APU oil cooler reduces the oil temperature using air:(B1)
+Supplied by cooling fan driven by gearbox.
+@@Sucked with a venturi effect generated by the exhaust gas.
+Tapped from outlet of Load compressor.
+
+The function of the thermostat bypass valve of the APU oil system is:(B1)
+Allowing the oil to bypass the oil cooler if oil temperature is too cold.
+Allowing the oil to bypass the oil cooler if it clogs.
+@@Allowing the oil to bypass the oil cooler if it clogs or oil temperature is too cold.
+
+If the advisory ‘OIL LVL LO’ is pulsing on APU page:
+@@It means low oil level condition.
+The APU can still operate for another 60 hours at normal oil consumption.
+It means the oil level to be checked.
+
+In case of high oil temperature or low oil pressure:
+The ECB will generate the maintenance message.
+@@The APU will shutdown automatically.
+ECB automatically aborts the start sequence.
+
+Which components of APU are actuated with fuel medium?(B1)
+IGV actuator, Surge Control Valve.
+IGV actuator, Bleed Control Valve.
+@@IGV actuator, Bleed Control Valve and Surge Control Valve.
+
+The APU low fuel pressure switch is:
+@@Monitored by the ECB and provide notification of low fuel pressure on the ECAM.
+Monitored by the ECB and providelow fuel pressure protective shutdown.
+Monitored by the ECB andrecorded by CMS.
+
+What is true regarding the APU shutdown?
+In flight, the protective shutdowns are inhibited even in case of major failures.
+During emergency or protective shut down there is 60 seconds cool down period.
+@@In normal shutdown the ECB decreases slowly the APU speed for a cooldown period.
+
+The basic function of these panels and walls are
+To protect surrounding structures/systems against temperature and handling loads
+To seal the LDCC adequately to make a fully air tight compartment for fire containment and fire extinguishing purpose
+@@All above
+
+How do the cargo lining panels attach to the A/C structure?
+@@With quick-release fasteners
+With screws
+With bolts
+
+The design of the floor panels is
+Aluminum alloy panel
+@@A composite sandwich construction (Carbon Fiber Reinforced Plastic (CFRP) fabrics with a honeycomb core)
+A composite sandwich construction (Glass Fiber Reinforced Plastic (GFRP) fabrics with a honeycomb core)
+
+To avoid the structure damage in case of high pressure difference between cabin and cargo
+@@The collapsing ceiling panels will open together with the decompression panels installed in the sidewall lining.
+Just only the decompression panels installed in the sidewall lining will blow in (or blow out)
+Just only the collapsing ceiling panels will release down
+
+Which function of Rapid decompression panels
+@@They equalize the pressure in both sections. (blow-in and blow-out)
+Only blow-out: in case of decompression in the cabin
+Only bow-in in case of decompression in the LDCC.
+
+Which types of PDUs are installed in CLS
+The self erecting PDU
+The spring loaded PDU
+@@The self erecting PDU (only installed in the ball mat area) and The spring loaded PDU (installed in the longitudinal area)
+
+The door sill latches hold the ULDs in the:
+X and Z direction
+X and Y direction
+@@Y and Z direction
+
+If simultaneous actions on the cargo outside control panel and the cargo inside control panel
+@@Will cause a complete stop of PDUs operation
+PDUs still operation
+Only erecting PDU stop operation
+
+The joystick of the inside control panel gives
+The IN and the OUT commandS
+The IN/OUT/FWD/AFT commands
+@@The FWD and the AFT commands
+
+In cargo loading system (CLS), the joystick of outside control panel gives
+The IN/OUT commands.
+The FWD/AFT commands
+@@The IN/OUT/FWD/AFT commands
+
+The CLS (Cargo loading system ) is energized thru the CCB when
+All the door sill latches are in the UP (locked) position
+@@All the door sill latches are in the DOWN (lowered) position
+The position of one door sill latch is different from the other ones
+
+What happen when a XZ latch raises up?
+The PDUs after a raised latch operates in brake mode
+@@All PDUs after a raised latch in load direction are inactive to drive ULDs.
+The PDUs before a raised latch operates in brake mode.
+
+LRUs of the cargo loading system (CLS) have an internal BITE are:
+The cargo control boxes
+The PDUs
+@@The cargo control boxes and the PDUs
+
+In cargo loading system (CLS), the cargo control box sends the failure messages to:
+@@CMS
+ECAM
+CMS and ECAM
+
+In Cargo Drainage System, the bilge drain valves installed at the bottom of fuselage panels, are used for the evacuation of fluids overboard
+The drain valves are spring loaded open on ground and will opened by the cabin differential pressure in flight
+@@The drain valves are spring loaded open on ground and will closed by the cabin differential pressure in flight
+The drain valves are spring loaded close on ground and will opened by the cabin differential pressure in flight
+
+Which cargo compartments are equipped with a drainage system?
+FWD cargo compartment, Bulk cargo compartment
+FWD cargo compartment, AFT cargo compartment.
+@@FWD cargo compartment, AFT cargo compartment, Bulk cargo compartment.
+
+The cockpit door can be kept electrically unlocked for maintenance
+By keeping the cockpit door toggle switch in the unlock position.
+By using the deadbolt to prevent door from closing.
+@@By pushing the maintenance switch on overhead panel.
+
+The cockpit door strikes are immediately de-energized to unlock the door when decompression is sensed
+By pressure sensors of ISIS system.
+By pressure sensors of CPCS (cabin pressure control system).
+@@By pressure sensors integrated in CDLCU (cockpit door locking control unit).
+
+The status cockpit door “closed and locked” on the cockpit door panel
+Sent from micro-switch that attached to each electrical strike.
+Based on voting logic of status of three electrical strikes.
+@@Sent from the switch in center strike.
+
+Decompression Deceleration Device decrease the speed of the cockpit door movement
+When cockpit door is opened rapidly.
+When shear pin of the device break to activate brake assembly.
+@@Both of above.
+
+Cabin Decompression and Evacuation Panel integrated in cockpit door
+Will open into the direction of the cockpit when rapid cabin decompression occurred.
+@@For evacuation of the cockpit when cockpit door is blocked.
+Both of above.
+
+The escape hatch can be
+Opened from inner side only
+Opened/Closed from outside and inside
+@@Opened/Closed from inner side and Opened from outside
+
+The passenger door bumper
+Absorbs the movement of the door while it opens or closes.
+Opens the door in emergency operation.
+@@Stops the door to prevent it from crashing on A/C skin
+
+The passenger door cannot be opened in flight due to
+@@The design profile of guide roller brackets and door stop fittings to prevent the relative movement between guide rollers and guide roller brackets as well as door stop fittings and door frame stop fittings under cabin pressure.
+Under cabin pressure the guide roller brackets lock the guide roller from moving away.
+Under cabin pressure the door stop fittings cannot move away from door frame stop fittings.
+
+When the door moved away from the door-frame
+@@The inner and outer handles cannot operate due to the anti-lowering lever fully locks the internal door mechanism.
+The inner handle can be operated.
+The slide selector lever can be operated.
+
+When the Slide Selector Lever moves to the DISARMED position
+@@The girt bar disengages from the floor fittings.
+The girt bar stays connected to the fuselage floor fittings.
+The girt bar disengage from the slide pack.
+
+Checking the DEOA (Damper and Emergency Operation Actuator) serviceable by
+@@Checking a pressure gauge installed on the cylinder in green band.
+Checking a pressure gauge installed on the cylinder and checking indication on FAP.
+Checking the bottle pressure status on FAP.
+
+After the passenger door open in emergency mode
+@@The door can be closed after acting on safety exhaust plug to release pressure in DEOA (Damper and Emergency Operation Actuator).
+The DEOA can be charged with gas on wing for serviceability.
+Both of above
+
+The latched and locked of cargo door is checking by
+Eight locking cam windows show green painted surface.
+An aft hook indicator flag does not protrude.
+@@Both of above.
+
+The EMP run automatically
+When the cargo door is unlatched, the EMP run 30s for bleeding hydraulic.
+When door unlatched and the toggle switch on the CDOP (cargo door operation panel) moves away from "NEUTRAL/DOOR STOP" position.
+@@Both of above.
+
+At starting of cargo door normal closure
+@@Hydraulic pressure is sent to the actuator extension chamber.
+Hydraulic pressure is sent to both chambers of actuator to prevent the free fall of cargo door.
+Hydraulic pressure is sent to actuator retraction chamber.
+
+For cargo door operation, if EMP( electric motor pump) fail to run automatically
+Always two staffs need for cargo door operation, one at cargo door operation panel, one at hydraulic yellow service panel to pressurize system.
+@@One staff at cargo door operation panel is enough, you can start EMP manual from cockpit.
+Cargo door can only be opened manually with anHydraulic Auxiliary Pump (HAP) through a gearbox and with the aid ofa hand pump handle installed in two parts (crank and extension lever) onthe two hydraulic Ground Service Panels (GSPs) (Yellow and Green).
+
+The red warning light on DIP( door indication panel) will flash
+When the A/C on ground and pressure inside A/C is 2.5 mbar higher than pressure outside.
+@@When the A/C on ground, pressure inside A/C is 2.5 mbar higher than pressure outside, the slide lever is in the disarmed position.
+When the A/C on ground, parking brake on, pressure inside A/C 2.5 mbar higher than pressure outside, the slide lever is in the disarmed position.
+
+When CPCS dose not get the closed and latched signal from bulk cargo door
+The pressurization of A/C is inhibited.
+@@The pressurization of A/C will be prevented on ground only.
+The pressurization of A/C has no affection.
+
+The indication 'SLIDE ARMED’ at the DIP ( door indication panel )comes on when
+A/C on ground and slide lever is armed.
+@@A/C on ground, slide lever is armed; the door operation handle lifted a few degrees.
+A/C on ground, slide lever is armed, parking brake is on, and the door operation handle is moved to start lifting the door.
+
+How many different types of composite material structures?
+Monolithic
+Sandwich and CFRP
+@@Monolithic and Sandwich
+
+What type of panel concepts on each section of the fuselage?
+@@4 panel per section
+2 Panel per section
+One sheet and make for each section
+
+Which the main material make for upper section of Nose Fusalage? (B1)
+@@Aluminum Alloy
+Carbon Fiber Reinforced Plastic (CFRP)
+Titanium alloy
+
+What material is maked Radome?
+Carbon Fiber Reinforced Plastic (CFRP)
+Glass Fiber Reinforced Plastic (GFRP)
+@@Quartz Fiber Reinforced Plastic (QFRP)
+
+On A350 A/C Which type of the Stringer used? (B1)
+@@Ω-shaped
+Z Section
+I Section
+
+Which component follow is maked by titanium? (B1)
+@@Pylon
+Wing Leading edge
+Bulkhead
+
+What material is maked for Windshield lower anh Upper cap (panel upper and lower windshield) to protect A/C against birtstrike?(B1)
+Titanium
+@@Aluminum
+Steel
+
+Which anwers follow is correct relate to lightning strike protection?(B1)
+Skin Panels have an inner layer of expanded copper foil on Fusalage and Wing
+Skin panels make by CFRP and have an inner layer of expanded copper foil
+@@Skin Panels have an inner layer of expanded copper foil except FWD Cockpit Upper panel of Nose Fusalage
+
+Which area used Electrical Structure Network for light strike protection purpose?
+Unpressurized Area
+@@Pressurized Area
+Both above
+
+Which methods are usualy for composite structure inspection?(B1)
+@@Ultrasonic for monolithic structure and tap test for sandwich
+Tap Test for Composite Structure
+Endy Current for monolithic and NDT for sandwich
+
+The skin panels in fuselage is made of
+@@Carbon Fiber Reinforced Plastic (CFRP).
+Alluminum alloy.
+Quartz Fiber Reinforced Plastic (QFRP).
+
+Disbonding is typical failure of
+@@The sandwich structure composite
+The monolithic structure composite.
+The metal alloy structure.
+
+Delamination is typical failure of
+The sandwich structure composite
+@@The monolithic structure composite.
+The metal alloy structure.
+
+Regarding the Nose Forward Fuselage Structure, of what are made the skin panels below and above the windshield ( B1, B2)
+Composite material
+@@Aluminum alloy
+Titanium alloy
+
+What is the function of the small hole near the bottom of the cabin window ( B1, B2)
+@@This vent hole is used to equalise the pressure between the panes in normal operating conditions.
+This vent hole is used to drain the water collected between the panes.
+This hole is used for the window assembly removal/installation.
+
+The THS tips are made of ( B1, B2)
+CFRP and aluminum alloy.
+CFRP only.
+@@Aluminum alloy only.
+
+Delamination of composite material is
+The kind of surface erosion.
+The separation between skin and core.
+@@The separation between skin plies.
+
+Carbon Fiber Reinforced Plastic (CFRP) material has ( B1, B2)
+@@Low electrical conductivity compared to metal.
+High electrical conductivity compred to metal.
+None of above is correct.
+
+Composite materials are used for
+Secondary structure.
+Primary structure.
+@@Primary and secondary structure.
+
+Corrosion is one typical defect of ( B1, B2)
+composite material
+@@aluminum alloy
+CFRP
+
+The airplane is divided into
+9 major zones
+7 major zones
+@@8 major zones.
+
+Deboning and delamination is defect of
+@@Composite material
+Steel
+Titanium
+
+The sandwich structure ( B1)
+Is made of layers of fibers and resin only.
+@@Is made of a core bonded between two monolithic skins.
+Is made of layers of fiber and resin or is made of a core bonded between two monolithic skins.
