@@ -109,7 +109,7 @@ To send systems information for ground station in case of failures.
 Which ECAM page displayed in cruise? (ME Repair, E&A Repair)
 ENGINE page
 FLT/CTL page
-CRUISE page
+@@CRUISE page
 DOOR page
 
 On which display does the warning message appear? (ME Repair, E&A Repair)
