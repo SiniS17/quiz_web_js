@@ -1999,9 +1999,8 @@ What kind of the following T&E should be evaluated by using The Evaluation of eq
 Non-specific tool/ equipment
 Specific tool/ equipment that is accepted by manufacturer of the aircraft/ aircraft component
 
-What agencies are acceptable/ recognized for calibrating the VAECO Calibration Required Tool and Equipment (CRTE)? (INV; SI)
-@@Agencies listed on List of Recognized Tool Subcontractors (VAECO Form 2062)
-@@All of the VAECO CRTE can only be calibrated at the approved calibration agencies.
+What agencies are acceptable/ recognized for calibrating the VAECO Calibration Required Tool and Equipment (CRTE)? (INV; SI) (Bank has 2 correct answers)
+@@Agencies listed on List of Recognized Tool Subcontractors (VAECO Form 2062), All of the VAECO CRTE can only be calibrated at the approved calibration agencies.
 OEM of CRTE
 VAECO Calibration workshop
 
