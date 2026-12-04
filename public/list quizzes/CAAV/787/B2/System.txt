@@ -26,17 +26,17 @@ Electrically control and Hydraulic operation.
 How to get access to the forward EE bay from the forward cargo compartment? (B2, no ans)
 You must remove a panel.
 Access door on the right side of the forward bulkhead wall.
-You can not access.
+@@You can not access.
 
 The electrical power system P500 and P600 power conversion panels do these power changes: (A, B2, no ans)
 235v ac to 115v ac, 115v ac to 235v ac
 235v ac to 28v dc, 28v dc to +/- 130v dc.
 @@235v ac to 115v ac, 115v ac to 235v ac; 235v ac to 28v dc, 28v dc to +/- 130v dc. 
 
-The current return network (CRN) provides a: (B2) (no ans)
+The current return network (CRN) provides a: (B2) (No answer, chat GPT)
 Return path for only fault AC and DC current from the loads to the sources.
 Supply path for normal and fault AC and DC current from the sources to the loads.
-Return path for normal and fault AC and DC current from the loads to the sources.
+@@ Return path for normal and fault AC and DC current from the loads to the sources.
 
 What is different between flight deck windows of B787 with other type airplane? (B2)
 Can open/ close from outside.
@@ -2691,7 +2691,7 @@ There is an isolation valve body and driveshaft in each fuel tank, their access 
 Nitrogen Enriched Air (NEA) is circulated in the center tank by: (A, B1, B2)
 @@The center tank jet pump ejector - the vent action draws the mixture of NEA and vent air across the center tank to the left center tank vent
 The center tank jet pump ejector - the vent action circulate NEA only to the left center tank vent
-@@The center tank jet pump ejector – the vent action blows NEA thru the piccolo tubes the center tank
+The center tank jet pump ejector – the vent action blows NEA thru the piccolo tubes the center tank
 
 What are the components for the structural thermal protection system in and around the nitrogen generation system (NGS) pack? (A, B1, B2)
 Pack bay temperature sensor, Overheat detection temperature sensors.
