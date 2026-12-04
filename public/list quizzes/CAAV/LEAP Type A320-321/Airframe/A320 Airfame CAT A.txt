@@ -314,8 +314,7 @@ Run when there is different pressure between inboard and outboard<1psi.
 @@Run continuously as soon as aircraft is electrically powered.
 
 The Cabin Pressure Controller (CPC) receives signals from LGCIU for:
-Pre-pressurization, pressurization, depressurization sequences and system transfer from
-CPC1 or CPC2
+@@Pre-pressurization, pressurization, depressurization sequences and system transfer from CPC1 or CPC2
 Pressurization, depressurization sequences and system transfer.
 Pre-pressurization, pressurization, depressurization sequences.
 
@@ -1242,7 +1241,8 @@ Black boxes and Computers.
 
 Electronic Centralized Aircraft Monitoring (ECAM) gives the information to flight crew are:
 Navigation Parameters.
-Aircraft System Displays, Faults, Checklists and the current operational status of the aircraft.	C. Flight path information
+@@Aircraft System Displays, Faults, Checklists and the current operational status of the aircraft.	
+Flight path information
 
 The Flight Warning Computers (FWC) supply the following information to EIS are:
 Only Attention getters
