@@ -1,0 +1,579 @@
+What PDOS components does the nose cowl house?(B1)
+Fan Cowl opening actuators
+Fan Cowl hold opening rods
+@@The actuation buttons
+
+Is the T20 probe heated?(B1)
+No
+@@Yes
+Depending on the ambient temperature
+
+For easier transportation , the Trent XWB engine’s splitting concept means:(B1)
+@@The engine core, the fan case (with the external gearbox), the fan blades and the spinner can be
+The fan blades and the spinner, the core module, the exhaust module can be separated.
+The compressor module, the core module, the exhaust module can be separated.
+
+What ensure the correct alignment of the inlet cowl to the engine fan case?(B1)
+@@There are 3 offset dowels.
+There are 52 nuts and bolts
+There are 4 hoist points
+
+What pressure does the PDOS operate at?(B1)
+@@2000 [psi]
+3000 [psi]
+5000 [psi]
+
+What power drives the PDOS system?(B1)
+@@28 VDC
+115 VAC
+28VDC and 115VAC
+
+Can you open/close the thrust reverser when PDOS is inoperative?(B1)
+No
+@@Yes, by hand pump
+Yes, you can do it manually.
+
+What load do the Trent XWBengine’s mounts take?(B1)
+@@FWD Mount: Vertical and Side, Rear Mount: Vertical, Side, Torsional, Thrust
+FWD Mount: Vertical, Thrust and Side, Rear Mount: Vertical, Side, Torsional
+FWD Mount: Vertical, Torsional, and Side, Rear Mount: Vertical, Side, Thrust
+
+The TH/R de-activation procedure for dispatch includes:(B1)
+Mechanical deactivation in two steps.
+@@Electrical deactivation and Mechanical deactivation.
+Electrical deactivation in two steps.
+
+To stow/deploy the TH/Rev translating sleeves manually :(B1)
+use a square drive tool on the upper actuator
+@@use a square drive tool on the center actuator
+use a square drive tool on the lower actuator
+
+What is the reason there is a check valve on the IP bleed system?(B1)
+@@Prevents HP6 back feeding
+Prevents the revers flow from the pneumatic system
+Prevents the flow from the starting system
+
+Name of the components that are on the engine wet drain system?(B1)
+@@Pylon, fuel drain tank, oil scupper, PDOS
+Starter, VFGs, Fuel pump, Hydraulic pump
+VSV Actuators.
+
+Where is the fuel drains tank located?(B1)
+@@R/H side of the Fan Case about the 4:30 AftLooking Forward.
+L/H side of the Fan Case about the 4:30 Aft Looking Forward.
+Bottom of the Fan Case.
+
+What prevents air into the fuel system from the fuel drain tank?(B1)
+@@The Float valve and Non-Return Valve.
+The mechanically operated drain valve.
+The Non-Return Valve.
+
+At what pressure do EDP operate at?(B1)
+3000psi
+4000psi
+@@5000psi
+
+If EDP disconnected due to a fault can they be reset?(B1)
+No.
+Yes in any case.
+@@Yes but only after troubleshooting
+
+Is the VFG oil system taken from the engine oil system?(B1)
+Yes, it shares the engine oil.
+No, it shares the PDOS oil.
+@@No
+
+What items are used to control the temperature of the VFG oil?(B1)
+@@SACOC&TBV, controlled by EEC.
+SACOC&de-congealing valve, controlled by EEC.
+SACOC, controlled by EEC.
+
+Can the VFG be reset an unlimited amount of times? (B1)
+@@No, maximum 14. Change VFG on 15th.
+Yes.
+No.
+
+If disconnected above idle, what actions must be carried out regarding VFG?(B1)
+@@VFG changed.
+Reconnect and check operation.
+Change oil, reconnect and check operation.
+
+Name the blade and turbine quantity’s(B1)
+@@LP 1-6, IP 8-2, HP 6-1
+LP 1-8, IP 6-2, HP 6-1
+LP 1-6, IP 6-2, HP 8-1
+
+How many bearing chambers are the 8 ball and roller bearings installed in?(B1)
+3 chambers.
+@@4 chambers.
+5 chambers.
+
+How are the Fan Blades retained in the hub?(B1)
+@@Shear keys
+Slider assembly
+Annulus filler
+
+How is the shear key securedin position into the disc slot?(B1)
+@@By Slider Assembly
+By a recess located in the fan disc slot
+By Annulus filler
+
+How is the spinner attached to the engine?(B1)
+@@By bolting to the spinner support ring that provides the compensation weights location.
+By bolting into the LP compressor disc
+By attaching to the annulus fillers.
+
+In what module is the front bearing housing?(B1)
+@@IPCompressor.
+Intermediate case.
+Fan case.
+
+In which module is the internal gearbox fitted?(B1)
+@@Intermediate case
+IPC
+Fan Case
+
+How many stages of BLISKS are there?(B1)
+3 on the first stages of the IPC
+3 on the rear stages of the HPC
+@@3 on the first stages of the HPC
+
+How are the HPT blades installed on the turbine disc?(B1)
+By dovetail slots
+@@By fir tree root
+By welding to the disc
+
+Can we change the Fan OuletGuilde Vanes in service ?(B1)
+Yes
+Yes, each OGV segment can be replaced.
+@@No
+
+How can you turn the LP, IP, HP system?(B1)
+LP carefully by hand, IP through cranking pad , HP drive via the oil breather
+@@LP carefully by hand, IP with special tooling, HP drive via the oil breather
+LP carefully by hand, IP through cranking pad, HP drive via the PMA.
+
+How many fan blades are allowed to be acceptably damaged in a fan set( regarding blade
+1
+2
+@@3
+
+Where are the fan balance weights installed?(B1)
+On the fan disc
+@@On the spinner support ring
+On the spinner
+
+Up to how many balance weights are available?(B1)
+5
+6
+@@7
+
+Where is the location of the Main Engine Fuel Pump Assembly( MEFP)? (B1)
+@@On the R/H side of the rear face on the external gearbox
+On the front face of the external gearbox
+On the L/H side of the external gearbox.
+
+What does the fuel LP centrifugal pump provide to the fuel HP gear pumps? (B1)
+Back up pressure for HP fuel pump.
+@@Sufficient fuel for HP fuel pump.
+Relief the load of fuel pump.
+
+Why do we have a two stage HP pumps? (B1)
+@@One for low RPM demands and one for high demands.
+To avoid cavitation and starvation.
+To provide sufficient fuel.
+
+What is the large stage of the HP flow controlled by? (B1)
+a combining spill valve in the HMU
+@@It is controlled by the position of the combined Non Return Valve and the Pressure Relief Valve.
+a bypass valve in the HMU
+
+What is the location of the Fuel Oil Heat Exchanger( FOHE) and fuel filter assembly? (B1)
+On the L/H side LP Fan Case
+It is fitted to the internal face of the engine fan case
+@@On the R/H side LP Fan Case
+
+What is the purpose of the Fuel Oil Heat Exchanger( FOHE)? (B1)
+@@To transfer the heat of the oil to the fuel system to prevent ice formation.
+To transfer the heat of the fuel to the oil system to prevent the fuel overheat situation.
+To transfer the heat of the oil to the fuel system or vice versa.
+
+If the LP fuel filter becomes blocked how the fuel is delivered to the HP pump? (B1)
+@@A by-pass valve is opened ( 25psi)
+In this case the fuel is not delivered to HP pump stage anyway.
+In this case the fuel is directly supplied to HMU
+
+What is the location of the HMU? (B1)
+@@On an adaptor block on the R/H side of the external gearbox.
+On the R/H side fan case.
+On the L/H side fan case.
+
+How does the EEC get feedback from the metering servo valves? (B1)
+RVDT
+@@LVDT
+Micro Switch
+
+What is the location of the Fuel Drain Tanks? (B1)
+L/H side Fan Case about the 4:30 postion aft looking forward
+@@R/H side Fan Case about the 4:30 postion aft looking forward
+R/H side in Zone #2
+
+How is air prevented from entering the fuel system from the drain tanks? (B1)
+@@The Non Return Valve( NRV) and the internal float valve
+The drain valve and NRV
+The drain valve and the internal float valve
+
+How do you ensure the correct fitment of the fuel spray nozzles( FSN)? (B1)
+@@By use of the correct tooling.
+By checking the alignment pin.
+By using distributor weight.
+
+Why are there distributor weights in the fuel spray nozzles( FSN)? (B1)
+@@For even fuel distribution between FSNs
+For better fuel vaporization at FSN heads
+To assure the FSNs correct installation
+
+What is the hydraulic medium used on the VSV/VIGV system?(B1)
+@@Fuel
+Oil
+Air
+
+How is the position of the VSV/VIGV feed back to the EEC?(B1)
+LVDT, one installed on the master actuator.
+@@LVDT, one per actuator feeding back to one channel.
+RVDT, one installed on the master actuator.
+
+What position do the VSV/VIGV fail to?(B1)
+High speed close position.
+Low speed close position
+@@High speed open position.
+
+What are the locations of the VSV/VIGV actuators?(B1)
+5 o’clock and 10 o’clock position on each side of HPC.
+@@5 o’clock and 10 o’clock position on each side of IPC.
+5 o’clock and 10 o’clock position on each side of fan case.
+
+What air supply is used for muscle power on the compressor bleed valves?(B1)
+IP8
+@@HP3
+HP6
+
+Which solenoid block provides the air supply to control the compressor handling bleed
+@@L/H block located behind the gas generator fairing.
+Center block located behind the gas generator fairing.
+L/H blocklocated behind the gas generator fairing.
+
+Does the compressor bleed valves feedback the position?(B1)
+Yes
+@@No
+Some of them provide position feedback.
+
+What would you expect to see if the bleed valves are stuck open/ closed?(B1)
+Open Stall, Closed High EGT.
+Open hot hung starts, ClosedHigh EGT.
+@@Open High EGT, Closed hot hung starts.
+
+What item does the R/H solenoid block control?(B1)
+Compressor Handling Bleed Valves.
+@@LPTCC valve, NAPRVSOV, NASOV, ESSAV.
+HPTCC, IPTCC, LPTCC, ESSAV, NASOV.
+
+How many solenoids are on the L/H controller block? (B1)
+4
+5
+@@6
+
+How many solenoids are on the R/H controller block?(B1)
+@@5 but only 4 used
+4
+6
+
+What type of temperature sensors are in zone 1&2?(B1)
+A thermocouple (TC)
+@@A resistance temperature device ( RTD)
+TC and RTD type
+
+What burst ducts is the zone 2 temperature sensor likely to detect?(B1)
+IPTCC duct
+Starter and NAI ducts
+@@ESS
+
+HP6 cooling air is used to cool what three main areas?(B1)
+@@HPT cooling, ventilate the combustor, HPT seal segments
+IPT cooling, ventilate the combustor, HPT seal segments
+IPT cooling, ventilate the combustor, LPT seal segments
+
+What is the medium used for the TCC system?(B1)
+IP5
+HP3
+@@Bypass fan air
+
+What position does the IP/HP TCC fail safe to?(B1)
+Failsafe open
+@@Failsafe close
+Failsafe to the last position
+
+How does the TCC valve feedback its position to the EEC?(B1)
+@@With the LVDT in the valve actuator.
+With the reed switch in the body of the valve actuator.
+With the RVDT in the valve actuator.
+
+What medium is used to actuate the LPTCC valve?(B1)
+IP8
+@@HP3
+HP6
+
+In what position is the LPTCC valve in cruise?(B1)
+@@Open
+Closed
+Partially closed
+
+In what position is the LPTCC valve in all other case except cruise?(B1)
+Open
+Closed
+@@Partially closed
+
+On a LPT overspeed what happens automatically?(B1)
+Fuel flow decreases, bleed valves open, VSVs move to close low speed condition
+@@Fuel flow stops, bleed valves open, VSVs move to close low speed condition
+Fuel flow decreases, bleed valves open, VSVs move to open high speed condition
+
+How is a LP shaft breakage detected?(B1)
+@@The EEC compares the LPC and LPT speeds, looking for differences between them
+The EEC detects a rapiddeceleration of N1.
+The EEC detects a rapid acceleration of LPT speeds.
+
+IPTOS what is the system comparing?(B1)
+@@The N2C speed with TCAF( Turbine Cooling Air Front) and TCAR( Turbine Cooling Air Rear)in case of High EGT shaft break.
+The EEC detects a rapid acceleration of N2.
+The N2 Compressor speed with N2 Turbine speed.
+
+N1 shaft overspeed what is the system looking at?(B1)
+Looking for NLC acceleration rate
+@@Looking for NLC and NLT over speeding at the same rate
+Looking for NLT acceleration rate
+
+N2 shaft overspeed what is the system looking at?(B1)
+The N2Compressor speed with N2 Turbine speed ( EGT within certain predetermined parameter)
+The N2 Turbine speed with TCAF and TCAR ( EGT within certain predetermined parameter)
+@@The N2Compressor speed with TCAF and TCAR ( EGT within certain predetermined parameter)
+
+How does the system know if there has been an IPT overspeed?(B1)
+@@The TCAF and TCAR arm the system once within certain predetermined parameters then shuts engine down if N2Trise up
+The TCAF and TCAR arm the system once within certain predetermined parameters then shuts engine down if N2C slow down
+The TCAF and TCAR exceed certain predetermined limit
+
+How can new software be loaded on EMU?(B1,B2)
+Via the replaceable module
+@@Via the OMT
+Via the portable equiptment
+
+What data does the DEP (Data Entry Plug) contain?(B1,B2)
+@@ESN, Rating, TGT trim, Standard, Intermix provision
+Engine P/N, ESN, thrust rating
+Engine P/N, ESN, thrust rating, hours and cycles.
+
+Which temperature is synthesized by the EEC? (B1,B2)
+T20
+@@T24
+T25
+
+How many LP speed sensors are located in the Front Bearing Housing( FBH)? (B1,B2)
+1
+2
+@@4
+
+How many IP speed sonsors are located in the Front Bearing Housing ( FBH)? (B1)
+@@4, 2 for EEC chanel A, 2 for EEC chanel B.
+2, 1 for EEC chanel A, 1 for EEC chanel B.
+1, for EEC chanel A.
+
+When in normal operation the EEC uses aircraft air data, when this is unavailable where is P0 signal obtained? (B1)
+Transducer installed in the inlet cowl.
+Transducer installed in NLG bay.
+@@Transducer within the EEC.
+
+When in normal operation the EEC uses aircraft air data, when this is unavailable where is T20 signal obtained? (B1)
+T0 sensor within EEC
+@@T20 probe
+T0 sensor within the NLG bay
+
+Which channel of the EEC senses T25 for Engine Health Monitoring( EHM)? (B1)
+Channel A
+@@Channel B
+Both channel
+
+Where is the location of the T25 sensor? (B1)
+IP5 sealing air tube.
+IP5 transfer air tube.
+@@IP8 cooling air tube.
+
+State the location of the T30 sensor? (B1)
+@@HPC casing
+IPC casing
+Intermediate case
+
+Which sensor is used in the detection of inclement weather? (B1)
+@@T30
+T50
+EGT
+
+T30 sensors: do they both signal to both channels or individually? (B1)
+@@Each channel of the EEC receives one T30 thermocouple signal.
+Both channel of the EEC are fed by 2 T30 thermocouple for redundancy.
+Both channel of the EEC are fed by one T30 thermocouple.
+
+What is the purpose of the T50 Thermocouple? (B1,B2)
+EEC uses it for indication.
+@@To provide the EEC with a sense of LPT exit temperature EHM only.
+EEC uses it for warning purpose.
+
+Where is the Ps42 sensor located? (B1)
+HPT casing
+IPT casing
+@@In the EMU
+
+What is the location of the TGT thermocouples? (B1,B2)
+TBH struts
+IPT stage 1 NGV
+@@LPT stage 1 NGV
+
+From what is the EGT derived for the cockpit display? (B1,B2)
+It is derived from T50.
+@@It is derived from TGT from calculations of TET.
+It is derived from T30.
+
+Engine vibration: where is the transducer located? (B1)
+Mounted on the Fan case.
+@@Mounted on the intermediate case.
+Mounted on the LPT case.
+
+How are the weights identified for trim balancing? (B1)
+@@No bolts, small, medium and large bolts.
+Short, medium and long bolts.
+Light, medium and heavy counterweights.
+
+What keep the translating cowls of the thrust reverser in stowed position? ( B1)
+primary locks installed on each screw-jack actuator
+primary locks installed on 2 locking screw-jack actuators
+@@primary locks installed on 2 locking screw-jack actuators and the tertiary locks
+
+The tertiary lock is controlled by: ( B1)
+@@PRIMs, SECs
+ETRAC
+EEC
+
+The functions of the ETRAC: ( B1)
+Control an actuator-located primary lock devices and the tertiary locks
+Control the tertiary locks and Drive the two T/R motors (one on the left cowl and one on the right
+@@Drive the two T/R motors and Control an actuator-located primary lock devices.
+
+Which T/R actuator has manual drive device? ( B1)
+Upper
+@@Center
+Lower
+
+To perform Thrust Reverser (T/R) cycling test: ( B1)
+Just carry out cockpit actions instructed on maintenance terminal.
+You can do it on OMT only
+@@You have to do cockpit actions and action on IRP as instructed on maintenance terminal
+
+Where is the oil scavenge filter located? (A, B1)
+Mounted on the scavenge oil pump assembly.
+@@Mounted on the oil tank
+Mounted on the external gearbox.
+
+Where is the oil pressure filter located and how is it identified? (A, B1)
+@@On the oil pressure pump, painted yellow.
+On the oil scavenge pump, pained yellow.
+On the oil tank, pained yellow.
+
+When a scavenge filter becomes blocked is the clogged indication immediately displayed in
+Yes.
+@@No, only after landing.
+No, only after engine shutdown.
+
+What type of oil temperature sensors are they? (B1)
+@@Dual channel resistance temperature device.
+Single channel resistance temperature device.
+Single channel thermocouple device.
+
+Where is the oil scavenging differential pressure transducer located? (B1)
+External gearbox
+@@Oil Debris Monitoring System( ODMS) housing.
+Oil tank
+
+What is the location of the oil pressure differential pressure transducer? (B1)
+@@On the oil pump assembly.
+On the oil tank.
+On the FOHE.
+
+Where are the oil differential pressure transducer points taken from? (B1)
+@@The outlet of the FOHE and the internal gearbox.
+The outlet of the oil pressure pump and the internal gearbox.
+The outlet of the oil pressure pump and the external gearbox.
+
+What is the pressure range of the oil pressure differential transducer? (B1)
+@@-50 pisd to 400 pisd
+-50 pisd to 40 pisd
+-50 pisd to 50 pisd
+
+What is the location of the low oil pressure switch? (B1)
+the upper face of the oil pump.
+@@the upper face of the FOHE.
+Oil Debris Monitoring System( ODMS) housing
+
+The FBH vent valve: how many positions does it have? (B1)
+@@2: Open and Closed.
+Modulating valve.
+3: Open, Standard and Closed.
+
+What does the vent air flow through to extract the oil? (B1)
+@@A centrifugal breather with a Retimet segments
+A de-aerator side the oil tank
+An air/oil separator installed on lubrication unit
+
+Where are the engine starting controls located? (B1)
+On the center pedestal.
+On the overhead panel.
+@@On the center pedestal and overhead panel.
+
+Where is the manual start switchs located? (B1)
+On the center pedestal.
+@@On the overhead panel
+On the center pedestal and overhead panel.
+
+Is the engine master switch “ hard wired” to the HMU? (B1)
+@@Yes
+No
+Yes, for Fuel Metering Valve controlling
+
+Does the EEC command the starter control valve (SCV) on manual start? (B1)
+No
+@@Yes
+No, the manual start pushbutton is ‘hard wired’ to SCV
+
+What does the Air Turbine Starter( ATS) rotate to drive the HPC? (B1)
+External gearbox, IPC, internal gearbox
+External gearbox, angle drive, IPC
+@@External gearbox, angle drive, internal gearbox
+
+What air cools the ignition leads? (B1)
+@@Fan by-pass air from the ITCC manifold
+HP6 air
+IP8 air
+
+How many start modes are there and what are they? (B1)
+4 modes: Auto, Manual, Dry Crank, Wet Crank.
+5 modes: Auto, Manual, Automatic inflight, Quick Relight, Auto Relight.
+@@7 modes: Auto, Manual, Automatic inflight, Quick Relight, Auto Relight, Dry Crank, Wet Crank
+
+What is the duty cycle for an extended Air Turbine Starter (ATS) operation? (B1)
+3 minutes operation, 30 seconds cooling
+@@5 minutes operation, 30 minutes cooling
+5 minutes operation, 1 minute cooling
+
+What is the duty cycle for a normal operation? (B1)
+x3, 3minutes operation with 30 seconds cooling then 30 minutes cooling.
+@@x2, 3minutes operation with 30 seconds cooling between then x1 further 1 minute operation then 30
+x3, 3minutes operation with 30 seconds cooling between then x1 further 1 minute operation then 30
